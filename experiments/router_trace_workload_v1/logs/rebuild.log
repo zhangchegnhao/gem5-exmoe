@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "prompt_count": 256,
+  "min_input_length": 2048,
+  "max_input_length": 2048,
+  "effective_tokens": 524288,
+  "padding_tokens": 0,
+  "special_token_ids_count": 0,
+  "unique_token_hashes": 256,
+  "source_counts": {
+    "code": 64,
+    "encyclopedia": 64,
+    "news": 64,
+    "math": 64
+  },
+  "selected_document_counts": {
+    "math": 703,
+    "code": 721,
+    "encyclopedia": 32,
+    "news": 252
+  },
+  "spans_reconstructed_exactly": true,
+  "batch_count_per_repeat": 380,
+  "repeats": 3,
+  "total_batches": 1140,
+  "all_batch_sizes_same_pool": true,
+  "tokenizer_vocab_size": 151646,
+  "tokenizer_special_ids": [
+    151643,
+    151644,
+    151645
+  ]
+}

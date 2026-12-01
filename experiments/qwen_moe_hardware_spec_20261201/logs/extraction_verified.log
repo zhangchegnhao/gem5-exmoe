@@ -1,0 +1,9 @@
+All tensor descriptors audited: model-00001-of-00008.safetensors
+All tensor descriptors audited: model-00002-of-00008.safetensors
+All tensor descriptors audited: model-00003-of-00008.safetensors
+All tensor descriptors audited: model-00004-of-00008.safetensors
+All tensor descriptors audited: model-00005-of-00008.safetensors
+All tensor descriptors audited: model-00006-of-00008.safetensors
+All tensor descriptors audited: model-00007-of-00008.safetensors
+All tensor descriptors audited: model-00008-of-00008.safetensors
+{"tensor_count": 4659, "expert_matrices": 4392, "model_bytes": 28631568384, "status": "PASS"}

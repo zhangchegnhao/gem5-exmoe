@@ -1,0 +1,10 @@
+{
+  "forward_count": 3,
+  "padded_width": 8,
+  "valid_lengths": [
+    8
+  ],
+  "chunk_size": 3,
+  "num_logits_to_keep": 1,
+  "wall_time_ns": 5441206
+}

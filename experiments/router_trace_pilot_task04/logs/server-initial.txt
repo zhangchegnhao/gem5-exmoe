@@ -1,0 +1,39 @@
+bash: line 1: /opt/router-trace-venv/bin/python: No such file or directory
+/root
+Mon Nov 30 11:19:55 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.159.04             Driver Version: 580.159.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          Off |   00000000:00:03.0 Off |                    0 |
+| N/A   32C    P0             58W /  400W |       0MiB /  81920MiB |     24%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Python 3.10.12
+Filesystem              Size  Used Avail Use% Mounted on
+overlay                  79G  968K   76G   1% /
+tmpfs                    32G     0   32G   0% /dev/shm
+UPFS:upfs-13n5o97wrrr4   40T   27T   13T  69% /model
+/dev/vda1                20G  4.4G   15G  23% /entrypoint.sh
+/dev/vda10              5.4M   24K  4.7M   1% /cloud
+/dev/vda2                79G  968K   76G   1% /etc/hosts
+tmpfs                    32G   12K   32G   1% /proc/driver/nvidia
+tmpfs                    32G  4.0K   32G   1% /etc/nvidia/nvidia-application-profiles-rc.d
+tmpfs                    32G     0   32G   0% /proc/acpi
+tmpfs                    32G     0   32G   0% /sys/firmware
+tmpfs                    32G     0   32G   0% /sys/devices/virtual/powercap
+tmpfs                    32G     0   32G   0% /proc/scsi
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi       2.8Gi        58Gi       0.0Ki       1.4Gi        59Gi
+Swap:             0B          0B          0B

@@ -1,0 +1,75 @@
+{
+  "origin": "synthetic_random_qwen",
+  "checkpoint_loaded": false,
+  "gpu_experiments_run": false,
+  "test_count": 25,
+  "tests_passed": true,
+  "packaged_source_test_count": 25,
+  "packaged_source_tests_passed": true,
+  "batch_count": 5,
+  "row_counts": {
+    "routed_raw": 576,
+    "shared_raw": 144,
+    "routed_aggregate": 720,
+    "shared_aggregate": 90
+  },
+  "example_sequence": [
+    0,
+    0,
+    2,
+    1,
+    1,
+    1
+  ],
+  "checkpoint_gate_passed": false,
+  "cuda_gate_passed": false,
+  "backup": true,
+  "reports": [
+    {
+      "passed": true,
+      "scope": "actual_dispatch_synthetic",
+      "steps": 6,
+      "layers": 3,
+      "raw_rows": 72,
+      "aggregate_rows": 144
+    },
+    {
+      "passed": true,
+      "scope": "actual_dispatch_synthetic",
+      "steps": 6,
+      "layers": 3,
+      "raw_rows": 72,
+      "aggregate_rows": 144
+    },
+    {
+      "passed": true,
+      "scope": "actual_dispatch_synthetic",
+      "steps": 6,
+      "layers": 3,
+      "raw_rows": 72,
+      "aggregate_rows": 144
+    },
+    {
+      "passed": true,
+      "scope": "actual_dispatch_synthetic",
+      "steps": 6,
+      "layers": 3,
+      "raw_rows": 72,
+      "aggregate_rows": 144
+    },
+    {
+      "passed": true,
+      "scope": "actual_dispatch_synthetic",
+      "steps": 6,
+      "layers": 3,
+      "raw_rows": 288,
+      "aggregate_rows": 144
+    }
+  ],
+  "evidence_sha256": {
+    "logs/tests-final.log": "660d1011c1e20061fa71ffc2dc8a77fc3a715c1846238a60cf46561861f48ce9",
+    "logs/package-tests-final.log": "6d5fe9b85f6657f9f81d7f0e5bd90bc9ae835b48fc3ec3584e4acfb3160ed136",
+    "logs/pip-check.log": "1aee79d1bd8c76275934f9b99c6331d41b820d5446655dc511463ac77890a57e",
+    "logs/cuda-preflight.json": "e6ab288dd8e4703fb44a973ad3ed5d88bba7af31ec6914c4c171c0c1c57508f8"
+  }
+}

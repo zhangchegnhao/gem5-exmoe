@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/ubuntu22/gem5/benchmarks/router_trace/cli.py", line 291, in <module>
+    main()
+  File "/home/ubuntu22/gem5/benchmarks/router_trace/cli.py", line 272, in main
+    validate_batch(path, require_checkpoint=args.require_checkpoint)
+  File "/home/ubuntu22/gem5/benchmarks/router_trace/artifacts.py", line 275, in validate_batch
+    require(m["model_origin"] == "qwen_checkpoint" and m["trace_enabled"], "synthetic/disabled Trace cannot pass real-model gate")
+  File "/home/ubuntu22/gem5/benchmarks/router_trace/common.py", line 44, in require
+    raise ValueError(message)
+ValueError: synthetic/disabled Trace cannot pass real-model gate

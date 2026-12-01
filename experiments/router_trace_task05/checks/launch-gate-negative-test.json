@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "case": "--execute without human authorization",
+  "exit_code": 1,
+  "refused_before_preflight_or_model_load": true
+}

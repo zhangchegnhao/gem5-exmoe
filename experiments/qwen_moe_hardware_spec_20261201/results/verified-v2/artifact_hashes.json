@@ -1,0 +1,19 @@
+{
+  "ce_dp_pim_compatibility.md": "a41eb8b71ceb05d8cbd2261eecdf810367fbdd32187aefcd2395e8e921894d2d",
+  "expert_architecture.json": "b9f555f57d0127448229516a4b93201ee02e13905f1cb3dcb2138a59d600037a",
+  "expert_ffn_structure.json": "81355ef1f3943850101b54cf2ef34aafe5136c1d9dd2f4f12c9a9c0f4abaf73e",
+  "expert_matrix_shapes.json": "463d899a53226a4da14b85950471463163e20f16530a40e75584afb921e0d95c",
+  "expert_precision_report.json": "660fea2510c634bc92b36634c186cbe39e5407c611d56cb408ecf2f6e2fee460",
+  "expert_storage_report.json": "24faefd6b1e32d6e716915c29710fe97e67142b1df028626d34d7ee8fbdc4f7f",
+  "model-00001-of-00008.safetensors.header.json": "96e146559d96f7a85e9301ed2a4c92137c2861e35dab27a28463839521956c04",
+  "model-00002-of-00008.safetensors.header.json": "75988ae2f2daa11a72d2bded7a09c047227b88a7b85e85396142390f96f72a26",
+  "model-00003-of-00008.safetensors.header.json": "1abe012c269c278ba39b9fba3be6f145799e7a25e4021fa81a29add5b2904f71",
+  "model-00004-of-00008.safetensors.header.json": "08b1cbccad5f5c81572d1ce064f7d9c100d632c6f505dbf222a378333f78982b",
+  "model-00005-of-00008.safetensors.header.json": "8eb7d95cbf034419f00b508527c057ab14152045ef73052fe693a22e52f8c066",
+  "model-00006-of-00008.safetensors.header.json": "cc90585804a8e3bb76ab6ebaa58063a4dc0cef41690ce52957fc02f30cbc06f6",
+  "model-00007-of-00008.safetensors.header.json": "7109f95e436c67f82c7cadf1a3e4111b5ace77cca518e31326e19816da9aa7c7",
+  "model-00008-of-00008.safetensors.header.json": "3b3731ba24248c8f2ef622976aa8b646ecc76c21d41dad38058ef0b52f6a67af",
+  "provenance.json": "d70eedf689d29fe04d362132b27980dee064b52f4b3b8268db2e0d39e5534f76",
+  "qwen_moe_hardware_spec.md": "1a30224227b48db71998fddc7963dc076bd575649ce58fa0889e66d98e451ecf",
+  "runtime_probe.json": "b0167377fdff24f2aea0e4d0ece91925a963d116ffe242f8ff57061d3c597c59"
+}

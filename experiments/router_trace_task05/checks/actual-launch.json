@@ -1,0 +1,24 @@
+{
+  "command": [
+    "/opt/router-trace-venv/bin/python",
+    "-m",
+    "benchmarks.router_trace.cli",
+    "run",
+    "--config",
+    "/data/router-task04/workspace/experiments/router_trace_task05/config/repeat000.json",
+    "--prompts",
+    "/data/router-task04/workspace/experiments/router_trace_workload_v1/frozen/prompt_manifest.json",
+    "--model-dir",
+    "/data/router-task04/models/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9",
+    "--repeat-id",
+    "0",
+    "--out",
+    "/data/router-task05/results/repeat-000"
+  ],
+  "run_hash": "7c1d3fd26f76d54214004fb4d7a457fb66db68be47fb4cd992459ac985ae6df0",
+  "authorization_sha256": "235e533fd5cd764b52c91b904b5563b77cb07fa1cce4507f92edd3d24855e7d4",
+  "allocator": "expandable_segments:True",
+  "repeat_id": 0,
+  "started_utc": "2026-11-30T13:30:27.416183+00:00",
+  "execution_cap_seconds": 21600
+}

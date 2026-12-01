@@ -1,0 +1,116 @@
+{
+  "dataset_id": "mixed-open-v1",
+  "schema_version": "router-workload/1.0",
+  "seed": 20261130,
+  "proportions_confirmed_by_user": true,
+  "source_info": [
+    {
+      "domain": "encyclopedia",
+      "repository": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "license": "CC-BY-SA-3.0 / GFDL; card prose also states CC-BY-SA-4.0",
+      "candidate_documents": 629,
+      "files": [
+        {
+          "path": "sources/wikitext/wikitext-2-raw-v1/train-00000-of-00001.parquet",
+          "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+          "url": "https://huggingface.co/datasets/Salesforce/wikitext/resolve/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/train-00000-of-00001.parquet",
+          "rows": 36718
+        }
+      ],
+      "proportion": 0.25,
+      "prompt_count": 64
+    },
+    {
+      "domain": "news",
+      "repository": "izumi-lab/wikinews-en-20230728",
+      "revision": "682cb1079b7b726cdb337275b2343043d10f9fd6",
+      "license": "CC-BY-2.5",
+      "candidate_documents": 43246,
+      "files": [
+        {
+          "path": "sources/wikinews/data/train-00000-of-00001-0a340a98021bbf76.parquet",
+          "sha256": "5d7d5d204797a3e160a64f6d19497518d63fd73c5d7476e938ba1e9ac5b1c322",
+          "url": "https://huggingface.co/datasets/izumi-lab/wikinews-en-20230728/resolve/682cb1079b7b726cdb337275b2343043d10f9fd6/data/train-00000-of-00001-0a340a98021bbf76.parquet",
+          "rows": 43246
+        }
+      ],
+      "proportion": 0.25,
+      "prompt_count": 64
+    },
+    {
+      "domain": "math",
+      "repository": "openai/gsm8k",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "license": "MIT",
+      "candidate_documents": 7473,
+      "files": [
+        {
+          "path": "sources/gsm8k/main/train-00000-of-00001.parquet",
+          "sha256": "ea82612ea9582142387730c793eb67d3b12849002bc0b7fa6f8efafa7351419d",
+          "url": "https://huggingface.co/datasets/openai/gsm8k/resolve/740312add88f781978c0658806c59bc2815b9866/main/train-00000-of-00001.parquet",
+          "rows": 7473
+        }
+      ],
+      "proportion": 0.25,
+      "prompt_count": 64
+    },
+    {
+      "domain": "code",
+      "repository": "google-research-datasets/mbpp",
+      "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+      "license": "CC-BY-4.0",
+      "candidate_documents": 974,
+      "files": [
+        {
+          "path": "sources/mbpp/full/train-00000-of-00001.parquet",
+          "sha256": "09d125ca31edacb7800be8c67c45abff618faf0214ff551291817d06bdb914ae",
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/train-00000-of-00001.parquet",
+          "rows": 374
+        },
+        {
+          "path": "sources/mbpp/full/test-00000-of-00001.parquet",
+          "sha256": "566fd53060ffba5766dace1d1e2f4c38906781526de222b0dfbdbc325b696c77",
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/test-00000-of-00001.parquet",
+          "rows": 500
+        },
+        {
+          "path": "sources/mbpp/full/validation-00000-of-00001.parquet",
+          "sha256": "3f0ec060987432d99fe8fb409d31e6c67445b208a01741c5583517c80a10fe80",
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/validation-00000-of-00001.parquet",
+          "rows": 90
+        },
+        {
+          "path": "sources/mbpp/full/prompt-00000-of-00001.parquet",
+          "sha256": "a053e4bb85ceb77430ae80592addb4ca4dc6ba087592f9e04537800ee88b7431",
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/resolve/4bb6404fdc6cacfda99d4ac4205087b89d32030c/full/prompt-00000-of-00001.parquet",
+          "rows": 10
+        }
+      ],
+      "proportion": 0.25,
+      "prompt_count": 64
+    }
+  ],
+  "prompt_count": 256,
+  "prompt_tokens": 2048,
+  "tokenizer_model": "Qwen/Qwen1.5-MoE-A2.7B",
+  "tokenizer_revision": "1a758c50ecb6350748b9ce0a99d2352fd9fc11c9",
+  "tokenizer_files_sha256": {
+    "tokenizer.json": "f7c9b2dba4a296b1aa76c16a34b8225c0c118978400d4bb66bff0902d702f5b8",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "tokenizer_config.json": "d30087dd5f3fe386f6d6c029a449798f118ff0afde8824c4d618eb9523d931e6"
+  },
+  "add_special_tokens": false,
+  "chat_template": false,
+  "automatic_bos_eos": false,
+  "separator": "\n\n",
+  "separator_ids": [
+    271
+  ],
+  "truncation": "nonoverlapping 2048-token stream slices; unused source tail discarded",
+  "padding": "none; mask all ones",
+  "corpus_order": "source then stable record ID; Python Random(20261130) shuffle",
+  "code_fields": "text + code + test_setup_code + test_list + challenge_test_list; all four official splits",
+  "repeat_policy": "3 independent processes, identical prompt order/grouping/greedy seed; not new independent samples"
+}

@@ -1,0 +1,1 @@
+{"passed": true, "partial": true, "hashed_files": 507, "batches": 27, "parquet_files": 216, "npz_files": 27, "wall_seconds": 20.873036377997778, "source": "experiments/router_trace_task05/restored/partial-001"}

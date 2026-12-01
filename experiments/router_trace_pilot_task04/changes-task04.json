@@ -1,0 +1,21 @@
+{
+  "modified": [
+    "benchmarks/router_trace/pilot.py",
+    "benchmarks/router_trace/README.md",
+    "benchmarks/router_trace/collector.py",
+    "benchmarks/router_trace/artifacts.py",
+    "benchmarks/router_trace/cli.py",
+    "benchmarks/router_trace/decode.py",
+    "benchmarks/router_trace/VALIDATION.md"
+  ],
+  "added": [
+    "benchmarks/router_trace/reference.py",
+    "benchmarks/router_trace/tests/test_pilot_task04.py"
+  ],
+  "removed": [],
+  "documentation": [
+    "docs/experiments/a100_pilot_validation_report.md",
+    "docs/experiments/router_trace_execution_runbook.md"
+  ],
+  "task_artifacts": "experiments/router_trace_pilot_task04/ (configs, scripts, evidence, backup, restored)"
+}

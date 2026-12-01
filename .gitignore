@@ -47,3 +47,14 @@ __pycache__/
 **/results/**/clean-smoke-results/
 **/results/**/clean-baseline-results/
 **/__pycache__/
+
+# 2026-12-01 checkpoint: source/configuration/frozen inputs and reports are versioned.
+# Raw cloud exports and duplicate restore/rehearsal trees remain on local disk;
+# see provenance/stage_snapshot_20261201.json for their locations and checksums.
+/experiments/router_trace_pilot_task04/backup/
+/experiments/router_trace_pilot_task04/restored/
+/experiments/router_trace_pilot_task04/deployment-inputs.tar.gz
+/experiments/router_trace_task05/backup/
+/experiments/router_trace_task05/restored/
+/experiments/router_trace_workload_v1/recovery-rehearsal*/
+/experiments/qwen_moe_hardware_spec_20261201/sources/ranges/*.bin

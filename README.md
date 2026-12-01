@@ -5,6 +5,7 @@
 - [版本管理、获取与离线复现](docs/GIT_WORKFLOW.md)
 - [TokenStack 硬件说明](experiments/tokenstack_arch_20261104/HARDWARE.md)
 - [A100a + 五栈系统模型](experiments/tokenstack_arch_20261104/GPU_SYSTEM.md)
+- [A100 实机算子采集工具与操作指南](benchmarks/a100/README.md)（已准备采集程序，尚无 A100 实测结果）
 - [最新统一验收报告](experiments/tokenstack_arch_20261104/results/tsv-gpu-acceptance-20261118-v1/README.md)
 - [离线发布与复现](experiments/tokenstack_arch_20261104/results/tsv-gpu-release-20261118-v1/REPRODUCE.md)
 - [工程协作规范](AGENTS.md)

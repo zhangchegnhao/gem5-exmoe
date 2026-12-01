@@ -1,0 +1,313 @@
+{
+  "passed": true,
+  "partial": true,
+  "hashed_files": 507,
+  "batches": 27,
+  "parquet_files": 216,
+  "npz_files": 27,
+  "wall_seconds": 20.873036377997778,
+  "source": "experiments/router_trace_task05/restored/partial-001",
+  "validation": [
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g001/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g002/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g003/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g004/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g005/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g006/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g007/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g008/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g009/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g010/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g011/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g012/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g013/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g014/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g015/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g016/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g017/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g018/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g019/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g020/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g021/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g022/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g023/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g024/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g025/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    },
+    {
+      "path": "experiments/router_trace_task05/restored/partial-001/results/repeat-000/repeat-000/fixed_active/bs-001/b001-c000-g026/attempt-000",
+      "report": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      }
+    }
+  ],
+  "archive_sha256": "0c35a6269177f98913efdc9740c85938c67153f9b73623171b7b3367818689bc",
+  "archive_bytes": 3876147,
+  "archive": "/home/ubuntu22/gem5/experiments/router_trace_task05/backup/router-task05-partial-001.tar.gz",
+  "source_preserved": true
+}

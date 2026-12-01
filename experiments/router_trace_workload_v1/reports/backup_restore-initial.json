@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "backup_kind": "local_independent_directories_only",
+  "remote_target": "TODO: configure",
+  "partial_backup": {
+    "verified": true,
+    "committed_batches": 1,
+    "files": 57
+  },
+  "partial_restore": {
+    "files": 58,
+    "hashes_identical": true,
+    "validated_batches": 1
+  },
+  "completed_backup": {
+    "verified": true,
+    "committed_batches": 5,
+    "files": 124
+  },
+  "completed_restore": {
+    "files": 124,
+    "hashes_identical": true,
+    "validated_batches": 5
+  },
+  "original_committed_batch_unchanged": true,
+  "failed_attempt_preserved": true,
+  "incomplete_batch_restarted_at_prefill": true,
+  "resumed_new_attempt": "restored-partial/repeat-000/fixed_active/bs-001/b001-c000-g001/attempt-001/COMMITTED.json",
+  "parquet_npz_reload_and_exact_validation": true,
+  "expert_sequence_replayed": true
+}

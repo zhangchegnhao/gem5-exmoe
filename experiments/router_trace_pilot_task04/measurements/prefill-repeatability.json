@@ -1,0 +1,205 @@
+{
+  "completed": true,
+  "repeatability": [
+    {
+      "prefill_chunk": 256,
+      "logits_routes_and_tokens_exact": true
+    },
+    {
+      "prefill_chunk": 2048,
+      "logits_routes_and_tokens_exact": true
+    }
+  ],
+  "route_differences_by_layer": [
+    {
+      "layer_id": 0,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 0
+    },
+    {
+      "layer_id": 1,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 10
+    },
+    {
+      "layer_id": 2,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 7
+    },
+    {
+      "layer_id": 3,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 11
+    },
+    {
+      "layer_id": 4,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 8
+    },
+    {
+      "layer_id": 5,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 13
+    },
+    {
+      "layer_id": 6,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 13
+    },
+    {
+      "layer_id": 7,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 14
+    },
+    {
+      "layer_id": 8,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 16
+    },
+    {
+      "layer_id": 9,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 12
+    },
+    {
+      "layer_id": 10,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 12
+    },
+    {
+      "layer_id": 11,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 16
+    },
+    {
+      "layer_id": 12,
+      "slots": 16,
+      "different_expert_slots": 3,
+      "different_execution_weights": 13
+    },
+    {
+      "layer_id": 13,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 15
+    },
+    {
+      "layer_id": 14,
+      "slots": 16,
+      "different_expert_slots": 0,
+      "different_execution_weights": 13
+    },
+    {
+      "layer_id": 15,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 10
+    },
+    {
+      "layer_id": 16,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 16
+    },
+    {
+      "layer_id": 17,
+      "slots": 16,
+      "different_expert_slots": 3,
+      "different_execution_weights": 12
+    },
+    {
+      "layer_id": 18,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 12
+    },
+    {
+      "layer_id": 19,
+      "slots": 16,
+      "different_expert_slots": 2,
+      "different_execution_weights": 14
+    },
+    {
+      "layer_id": 20,
+      "slots": 16,
+      "different_expert_slots": 7,
+      "different_execution_weights": 16
+    },
+    {
+      "layer_id": 21,
+      "slots": 16,
+      "different_expert_slots": 10,
+      "different_execution_weights": 11
+    },
+    {
+      "layer_id": 22,
+      "slots": 16,
+      "different_expert_slots": 4,
+      "different_execution_weights": 11
+    },
+    {
+      "layer_id": 23,
+      "slots": 16,
+      "different_expert_slots": 3,
+      "different_execution_weights": 13
+    }
+  ],
+  "model_revision": "1a758c50ecb6350748b9ce0a99d2352fd9fc11c9",
+  "protocol_prefill_chunk": 256,
+  "comparison_prefill_chunk": 2048,
+  "batch_size": 1,
+  "prompt_length": 2048,
+  "comparisons": [
+    {
+      "position": 0,
+      "max_abs": 0.5,
+      "mean_abs": 0.046455319970846176,
+      "exact": false,
+      "argmax_equal": true
+    },
+    {
+      "position": 1,
+      "max_abs": 0.62890625,
+      "mean_abs": 0.11218582838773727,
+      "exact": false,
+      "argmax_equal": true
+    },
+    {
+      "position": 2,
+      "max_abs": 0.375,
+      "mean_abs": 0.06272280216217041,
+      "exact": false,
+      "argmax_equal": true
+    },
+    {
+      "position": 3,
+      "max_abs": 0.21875,
+      "mean_abs": 0.04153250902891159,
+      "exact": false,
+      "argmax_equal": true
+    },
+    {
+      "position": 4,
+      "max_abs": 0.265625,
+      "mean_abs": 0.03927615284919739,
+      "exact": false,
+      "argmax_equal": true
+    }
+  ],
+  "generated_ids_equal": true,
+  "route_selections_exact": false,
+  "raw_routes_exact_ignoring_prefill_forward_ids": false,
+  "policy": "sensitivity only: chunk256 remains frozen; BF16 shape-dependent differences are reported, never silently change protocol"
+}

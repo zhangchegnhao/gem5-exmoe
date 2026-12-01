@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "wall_seconds": 24.08031259299969,
+  "archive_bytes": 144512627,
+  "files": [
+    "/data/router-task04-pilot-export-001.tar.gz",
+    "/data/router-task04-pilot-export-001.tar.receipt.json",
+    "/data/router-task04-export-001.log"
+  ]
+}

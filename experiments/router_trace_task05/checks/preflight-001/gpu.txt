@@ -1,0 +1,4 @@
+name, uuid, memory.total [MiB], memory.free [MiB], memory.used [MiB], driver_version, mig.mode.current
+NVIDIA A100-SXM4-80GB, GPU-d2b7254d-bbc0-9af8-b2d0-84c6471afdcf, 81920 MiB, 80723 MiB, 429 MiB, 580.159.04, Disabled
+
+15257, [Not Found], 420 MiB

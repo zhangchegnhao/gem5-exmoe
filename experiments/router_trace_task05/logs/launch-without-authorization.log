@@ -1,0 +1,5 @@
+{"mode": "execute_requested", "command": ["/home/ubuntu22/gem5/.venvs/router-trace/bin/python", "-m", "benchmarks.router_trace.cli", "run", "--config", "/home/ubuntu22/gem5/experiments/router_trace_task05/config/repeat000.json", "--prompts", "/home/ubuntu22/gem5/experiments/router_trace_workload_v1/frozen/prompt_manifest.json", "--model-dir", "/data/router-task04/models/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9", "--repeat-id", "0", "--out", "/data/router-task05/results/repeat-000"], "run_hash": "7c1d3fd26f76d54214004fb4d7a457fb66db68be47fb4cd992459ac985ae6df0", "batch_count": 380}
+Traceback (most recent call last):
+  File "/home/ubuntu22/gem5/experiments/router_trace_task05/scripts/launch_repeat000.py", line 25, in <module>
+    assert a.authorization is not None,'explicit recorded human authorization required; this program cannot grant it'
+AssertionError: explicit recorded human authorization required; this program cannot grant it

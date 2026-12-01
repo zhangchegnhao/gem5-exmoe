@@ -1,0 +1,11 @@
+Start repeat=0 b001-c000-g000 -> experiments/router_trace_local_20261130/runs/mock-v1/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000
+Validated b001-c000-g000: 72 raw rows, 6 steps
+Start repeat=0 b001-c000-g001 -> experiments/router_trace_local_20261130/runs/mock-v1/repeat-000/fixed_active/bs-001/b001-c000-g001/attempt-000
+Validated b001-c000-g001: 72 raw rows, 6 steps
+Start repeat=0 b001-c000-g002 -> experiments/router_trace_local_20261130/runs/mock-v1/repeat-000/fixed_active/bs-001/b001-c000-g002/attempt-000
+Validated b001-c000-g002: 72 raw rows, 6 steps
+Start repeat=0 b001-c000-g003 -> experiments/router_trace_local_20261130/runs/mock-v1/repeat-000/fixed_active/bs-001/b001-c000-g003/attempt-000
+Validated b001-c000-g003: 72 raw rows, 6 steps
+Start repeat=0 b004-c000-g000 -> experiments/router_trace_local_20261130/runs/mock-v1/repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000
+Validated b004-c000-g000: 288 raw rows, 6 steps
+Complete: 5 validated batches

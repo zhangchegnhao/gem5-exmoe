@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "base_commit": "580be57ba65b8d0541719782500762a2ef49ae97",
+  "branch": "main",
+  "scope": "Source, configuration, frozen inputs and licenses, local validation and analysis reports; large raw exports and weight payloads remain local. Not an offline backup of all experiments.",
+  "excluded_trees": {
+    "experiments/router_trace_pilot_task04/backup": {
+      "files": 1733,
+      "bytes": 749416065,
+      "storage": "local_only; unchanged"
+    },
+    "experiments/router_trace_pilot_task04/restored": {
+      "files": 1718,
+      "bytes": 604824189,
+      "storage": "local_only; unchanged"
+    },
+    "experiments/router_trace_task05/backup": {
+      "files": 10,
+      "bytes": 114334434,
+      "storage": "local_only; unchanged"
+    },
+    "experiments/router_trace_task05/restored": {
+      "files": 12982,
+      "bytes": 338999542,
+      "storage": "local_only; unchanged"
+    },
+    "experiments/qwen_moe_hardware_spec_20261201/weights": {
+      "files": 178,
+      "bytes": 2482869805,
+      "storage": "local_only; unchanged"
+    },
+    "experiments/router_trace_workload_v1/recovery-rehearsal": {
+      "files": 488,
+      "bytes": 1802040,
+      "storage": "local_only; unchanged"
+    },
+    "experiments/router_trace_workload_v1/recovery-rehearsal-final": {
+      "files": 490,
+      "bytes": 1822484,
+      "storage": "local_only; unchanged"
+    },
+    "experiments/router_trace_workload_v1/recovery-rehearsal-v2": {
+      "files": 490,
+      "bytes": 1822092,
+      "storage": "local_only; unchanged"
+    }
+  },
+  "local_artifacts": [
+    {
+      "path": "experiments/router_trace_pilot_task04/backup/router-task04-pilot-export-001.tar.gz",
+      "bytes": 144512627,
+      "sha256": "655c9cb39c79495c085e40c5dc9dc51e971f9709980983fdbffe59e4e9e6b21c",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/router_trace_task05/backup/router-task05-final-001.tar.gz",
+      "bytes": 73014207,
+      "sha256": "7fb4c06093f5e8e2210d82bce5dbd19a9ce21e8f8a0b2e4d2c6ea3942ad0b242",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/router_trace_task05/backup/router-task05-partial-001.tar.gz",
+      "bytes": 3876147,
+      "sha256": "0c35a6269177f98913efdc9740c85938c67153f9b73623171b7b3367818689bc",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/router_trace_task05/backup/router-task05-partial-002.tar.gz",
+      "bytes": 12520221,
+      "sha256": "933ff70fb932db322a81bfca67fb936f163a0b6945a794449807463141dafbeb",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/router_trace_task05/backup/router-task05-partial-003.tar.gz",
+      "bytes": 23750962,
+      "sha256": "c9588827ef920fc85b57d086d999b5ed26581e97a1e83e6f10f9a9bc2e3c006c",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/router_trace_task05/backup/task05-delivery-supplement-001.tar.gz",
+      "bytes": 1171526,
+      "sha256": "b59513a3328457f7de2849ec1533005ef6fdd811c1e52207ad902b825149db70",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/router_trace_pilot_task04/deployment-inputs.tar.gz",
+      "bytes": 46119499,
+      "sha256": "b067bc8435e43536355d2d92120c4ddcd6f3e45a16eb5aff80ff2ec3cf41d797",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.experts.0.down_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "45297e79576d3833d3770a90f8817b2b6495398c7210cb183608d5b28175bf58",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.experts.0.gate_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "a2b46a9d5d2d7123dea80c0dcb32d1931360239807dfb1666fda14f6fcb70bd1",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.experts.0.up_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "66ea8bc6639db153d08ad241a1759d6bfe694d03e285928da37b96fa507aa570",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.gate.weight.bin",
+      "bytes": 245760,
+      "sha256": "6427fef7c2ce3f37dd35f18143c8aad04aa9c3b2e460bccacfffaf32e0796a3f",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.shared_expert.down_proj.weight.bin",
+      "bytes": 23068672,
+      "sha256": "67e4a8ef715057602903b122a15a806445f011aa13f20ae0bec37935beaf0fe5",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.shared_expert.gate_proj.weight.bin",
+      "bytes": 23068672,
+      "sha256": "e031f87ea43cab617a518ef35bc62566fb544243b9c9e6ce3fe00cb76fffbae8",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.shared_expert.up_proj.weight.bin",
+      "bytes": 23068672,
+      "sha256": "999e14b1cb41b0b71e11cc9a13303a546e43e2fe1e74c7b6a00ce8f8169833b0",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.0.mlp.shared_expert_gate.weight.bin",
+      "bytes": 4096,
+      "sha256": "4fb9b72d98117103e7dc07d5d8b1e65ada54dec17e100c62af2a03ded38745b9",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.12.mlp.experts.17.down_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "c86e636c89a8634c7e6beb086837d94600cf28f74fe4dc41c50404a053d4de12",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.12.mlp.experts.17.gate_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "976c9929354d234049f16a59165522b827aad0bc4576ad6b32def99b7c4951d2",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.12.mlp.experts.17.up_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "32bf1af0c52939371861ffca9c07c93c7f86789b8a5b12a2fea1758d50fec503",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.23.mlp.experts.59.down_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "910d6b165fdc1bdc239121543a7b84ab8bc6ca3d58ae83b5888f895aa205303f",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.23.mlp.experts.59.gate_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "766dc45b08a4f7c838478bcce642d4e71b9c9c7e5d7364ed551e8e1096dea814",
+      "storage": "local_only; unchanged"
+    },
+    {
+      "path": "experiments/qwen_moe_hardware_spec_20261201/sources/ranges/model.layers.23.mlp.experts.59.up_proj.weight.bin",
+      "bytes": 5767168,
+      "sha256": "29fc924d1a186ee03540db7970537984d49434e36b141572936119a86187c966",
+      "storage": "local_only; unchanged"
+    }
+  ],
+  "partial_weights": "weights/ contains incomplete downloads and remains excluded; do not treat as a verified full checkpoint."
+}

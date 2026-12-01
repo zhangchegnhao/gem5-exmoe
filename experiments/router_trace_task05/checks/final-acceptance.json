@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "scope": "repeat-000 only; frozen chunk256 fixed-active protocol",
+  "batches": 380,
+  "failed_attempts": 0,
+  "remaining_repeats_authorized": false,
+  "next_repeats_started": false,
+  "histogram_and_load_conservation": true,
+  "final_archive_sha256": "7fb4c06093f5e8e2210d82bce5dbd19a9ce21e8f8a0b2e4d2c6ea3942ad0b242",
+  "evidence_sha256": {
+    "protected-after.json": "c55ab893e83281daf73a8c606c466ca84e7c9a97e2864624efb9a345968fc9e5",
+    "core-source-after.json": "754ab7f5910d2d98faf14ce4a1c782dd37d18e29b7871bb1847d58129410bc51",
+    "replay-boundaries.json": "093c27ec3c9b48a1d92b67fa8710b76fe2ad560493a12843ec568c4154ba2bca",
+    "final-restore.json": "cdfd9092700d66812025f851e83516cb07d84716f4ed287b940956adc265de39",
+    "final-metrics.json": "9a75a64d6b7bcc0a692f43d1d93a99dbfe33aed706e2dabc72304c88779a713f",
+    "cross-bs-output-comparison.json": "b79f61bb06eae060a8e5ac3ed4ccb377d216fc5d45a19513068130b55aafbac6"
+  },
+  "report_sha256": "a44c84c82e916de301fac7463cf879f0632b04fc6bd0a5b95dd7f053835702f8"
+}

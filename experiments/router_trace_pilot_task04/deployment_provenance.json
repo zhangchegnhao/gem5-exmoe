@@ -1,0 +1,7 @@
+{
+  "git_commit": "580be57ba65b8d0541719782500762a2ef49ae97",
+  "git_branch": "main",
+  "source_contract": "candidate-source-sha256.json",
+  "environment": "independent /opt/router-trace-venv",
+  "full_matrix_authorized": false
+}

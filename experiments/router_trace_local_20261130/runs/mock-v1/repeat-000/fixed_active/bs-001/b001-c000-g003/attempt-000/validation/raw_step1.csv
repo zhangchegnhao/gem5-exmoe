@@ -1,0 +1,13 @@
+experiment_id,repeat_id,mode,batch_id,decode_step,layer_id,request_id,token_id,token_position,active_batch_size,terminal_probe,after_eos,forward_id,expert_kind,expert_id,route_slot,routing_weight
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,0,b001-c000-g003-r000,41,8,1,False,False,4,routed,2,0,0.14618657529354095
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,0,b001-c000-g003-r000,41,8,1,False,False,4,routed,1,1,0.13171078264713287
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,0,b001-c000-g003-r000,41,8,1,False,False,4,routed,7,2,0.13045918941497803
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,0,b001-c000-g003-r000,41,8,1,False,False,4,routed,4,3,0.1274949163198471
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,1,b001-c000-g003-r000,41,8,1,False,False,4,routed,6,0,0.1408814638853073
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,1,b001-c000-g003-r000,41,8,1,False,False,4,routed,4,1,0.1290900856256485
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,1,b001-c000-g003-r000,41,8,1,False,False,4,routed,1,2,0.12720027565956116
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,1,b001-c000-g003-r000,41,8,1,False,False,4,routed,0,3,0.12535300850868225
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,2,b001-c000-g003-r000,41,8,1,False,False,4,routed,6,0,0.136029914021492
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,2,b001-c000-g003-r000,41,8,1,False,False,4,routed,5,1,0.1338009238243103
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,2,b001-c000-g003-r000,41,8,1,False,False,4,routed,1,2,0.12639343738555908
+mock-router-local-v1,0,fixed_active,b001-c000-g003,1,2,b001-c000-g003-r000,41,8,1,False,False,4,routed,4,3,0.1263727992773056

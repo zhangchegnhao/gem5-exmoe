@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "planned_batches": 1140,
+  "independent_process_repeat_plans": 3,
+  "frozen_batch_manifests_match": true,
+  "python_files_parsed": 20,
+  "markdown_links_valid": true,
+  "source_archive_matches_current_files": true,
+  "no_full_checkpoint_downloaded": true
+}

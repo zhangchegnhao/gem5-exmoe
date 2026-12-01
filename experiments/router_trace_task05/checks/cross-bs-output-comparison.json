@@ -1,0 +1,47 @@
+{
+  "groups": [
+    {
+      "batch_size": 1,
+      "prompts": 256,
+      "output_sequences_different_from_bs1": 0,
+      "token_positions_different_from_bs1": 0,
+      "total_token_positions": 32768
+    },
+    {
+      "batch_size": 4,
+      "prompts": 256,
+      "output_sequences_different_from_bs1": 124,
+      "token_positions_different_from_bs1": 8735,
+      "total_token_positions": 32768
+    },
+    {
+      "batch_size": 8,
+      "prompts": 256,
+      "output_sequences_different_from_bs1": 127,
+      "token_positions_different_from_bs1": 9434,
+      "total_token_positions": 32768
+    },
+    {
+      "batch_size": 16,
+      "prompts": 256,
+      "output_sequences_different_from_bs1": 142,
+      "token_positions_different_from_bs1": 10459,
+      "total_token_positions": 32768
+    },
+    {
+      "batch_size": 32,
+      "prompts": 256,
+      "output_sequences_different_from_bs1": 139,
+      "token_positions_different_from_bs1": 10079,
+      "total_token_positions": 32768
+    },
+    {
+      "batch_size": 64,
+      "prompts": 256,
+      "output_sequences_different_from_bs1": 133,
+      "token_positions_different_from_bs1": 9969,
+      "total_token_positions": 32768
+    }
+  ],
+  "interpretation": "Same prompt pool does not guarantee same autoregressive outputs across batch shapes; no inference of an independent-repeat or Collector ON/OFF failure."
+}

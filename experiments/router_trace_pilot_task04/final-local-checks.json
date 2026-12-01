@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "source_files_match_measured_runtime": {
+    "a100/collect_env.py": true,
+    "a100/common.py": true,
+    "router_trace/README.md": true,
+    "router_trace/VALIDATION.md": true,
+    "router_trace/__init__.py": true,
+    "router_trace/adapter.py": true,
+    "router_trace/artifacts.py": true,
+    "router_trace/bootstrap.sh": true,
+    "router_trace/cli.py": true,
+    "router_trace/collector.py": true,
+    "router_trace/common.py": true,
+    "router_trace/configs/mock.json": true,
+    "router_trace/configs/mock_prompts.json": true,
+    "router_trace/configs/qwen_bs64_stress.json": true,
+    "router_trace/configs/qwen_capacity_pilot.json": true,
+    "router_trace/configs/qwen_full.json": true,
+    "router_trace/configs/qwen_smoke.json": true,
+    "router_trace/decode.py": true,
+    "router_trace/inputs.py": true,
+    "router_trace/models.py": true,
+    "router_trace/package.py": true,
+    "router_trace/pilot.py": true,
+    "router_trace/prepare_prompts.py": true,
+    "router_trace/provenance/generation_config.json": true,
+    "router_trace/provenance/qwen_config.json": true,
+    "router_trace/reference.py": true,
+    "router_trace/requirements-cpu.lock": true,
+    "router_trace/requirements-cuda.lock": true,
+    "router_trace/requirements.lock": true,
+    "router_trace/server.py": true,
+    "router_trace/tests/test_pilot_task04.py": true,
+    "router_trace/tests/test_pipeline.py": true,
+    "router_trace/tests/test_readiness.py": true
+  },
+  "report_links": [
+    {
+      "target": "../../experiments/router_trace_pilot_task04/backup-restore-final.json",
+      "exists": true
+    },
+    {
+      "target": "../../experiments/router_trace_pilot_task04/backup-validation.json",
+      "exists": true
+    },
+    {
+      "target": "../../experiments/router_trace_pilot_task04/restore-validation.json",
+      "exists": true
+    },
+    {
+      "target": "../../experiments/router_trace_pilot_task04/measurements/pilot-measurements.json",
+      "exists": true
+    }
+  ],
+  "protected_repositories_unchanged": true,
+  "formal_matrix_started": false
+}

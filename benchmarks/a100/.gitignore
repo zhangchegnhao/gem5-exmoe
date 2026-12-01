@@ -1,0 +1,4 @@
+# Keep raw measurement data together locally; explicitly archive/share a complete run.
+/runs/
+/dist/
+/.venv/

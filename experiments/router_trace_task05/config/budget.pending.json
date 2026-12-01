@@ -1,0 +1,11 @@
+{
+  "status": "pending_user_information",
+  "currency": null,
+  "hourly_rate": null,
+  "current_accrued_cost": null,
+  "billing_start": null,
+  "remaining_hours": null,
+  "remaining_amount": null,
+  "repeat000_recommended_hours": 6,
+  "execution_authorized": false
+}

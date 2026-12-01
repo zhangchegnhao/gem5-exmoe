@@ -1,0 +1,767 @@
+{
+  "device": "cpu",
+  "torch": "2.5.1+cpu",
+  "autocast": false,
+  "seed": 20261201,
+  "threads": 4,
+  "input": "synthetic random activations; real sampled checkpoint payloads",
+  "scope": "operator-visible dtypes; no backend accumulator claim; all-layer structure from actual headers",
+  "expert_cases": [
+    {
+      "layer": 0,
+      "expert": 0,
+      "kind": "routed",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 0,
+      "expert": 0,
+      "kind": "routed",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 12,
+      "expert": 17,
+      "kind": "routed",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 12,
+      "expert": 17,
+      "kind": "routed",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 23,
+      "expert": 59,
+      "kind": "routed",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 23,
+      "expert": 59,
+      "kind": "routed",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 0,
+      "expert": null,
+      "kind": "shared",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            5632
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            5632
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            5632
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 0,
+      "expert": null,
+      "kind": "shared",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.bfloat16",
+      "activation_dtype": "torch.bfloat16",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            5632
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            5632
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            5632
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.bfloat16",
+          "output_dtype": "torch.bfloat16",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.bfloat16",
+      "output_dtype": "torch.bfloat16",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 0,
+      "expert": 0,
+      "kind": "routed",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 0,
+      "expert": 0,
+      "kind": "routed",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 12,
+      "expert": 17,
+      "kind": "routed",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 12,
+      "expert": 17,
+      "kind": "routed",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 23,
+      "expert": 59,
+      "kind": "routed",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 23,
+      "expert": 59,
+      "kind": "routed",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            1408
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 0,
+      "expert": null,
+      "kind": "shared",
+      "tokens": 1,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            5632
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            5632
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            5632
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            1,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    },
+    {
+      "layer": 0,
+      "expert": null,
+      "kind": "shared",
+      "tokens": 3,
+      "weight_compute_dtype": "torch.float32",
+      "activation_dtype": "torch.float32",
+      "operators": {
+        "gate_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            5632
+          ]
+        },
+        "act_fn": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            5632
+          ]
+        },
+        "up_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            5632
+          ]
+        },
+        "down_proj": {
+          "input_dtype": "torch.float32",
+          "output_dtype": "torch.float32",
+          "output_shape": [
+            3,
+            2048
+          ]
+        }
+      },
+      "hadamard_dtype": "torch.float32",
+      "output_dtype": "torch.float32",
+      "formula_bitwise_match": true,
+      "all_outputs_finite": true
+    }
+  ],
+  "complete_moe_case": null,
+  "router_shared_case": {
+    "layer": 0,
+    "scope": "actual router, topk/cast and shared gate; full routed aggregation not executed",
+    "router_logits_dtype": "torch.bfloat16",
+    "softmax_dtype": "torch.float32",
+    "selected_probability_dtype_after_cast": "torch.bfloat16",
+    "selected_probability_sum_before_cast": 0.22345994412899017,
+    "selected_experts": [
+      [
+        20,
+        47,
+        52,
+        48
+      ]
+    ],
+    "shared_gate_dtype": "torch.bfloat16",
+    "shared_weighted_output_dtype": "torch.bfloat16",
+    "all_outputs_finite": true
+  }
+}

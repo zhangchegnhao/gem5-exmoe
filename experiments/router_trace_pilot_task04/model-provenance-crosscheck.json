@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "revision": "1a758c50ecb6350748b9ce0a99d2352fd9fc11c9",
+  "weight_sha256": {
+    "model-00001-of-00008.safetensors": "44f12f5b3d4e8eebeb55fa733e9dbbd7e119c9bf1502251638223e0dc2a926f0",
+    "model-00002-of-00008.safetensors": "20a99873170c32cd91b489a10ab9408ca73d3f20cf5f57370cf31699aaf2d266",
+    "model-00003-of-00008.safetensors": "e0b7cd920fc98f99e1d83ea856e73f451029ed16dba7ff83b4b839e77ba2d229",
+    "model-00004-of-00008.safetensors": "e2be2af186e5c042e2246947d13640df5bd4ed59512932573996aca155b8e9a9",
+    "model-00005-of-00008.safetensors": "3b75e01d4df9de74823e146a2c1e8826c80f838dcc7d1bd3bf376b68b8a527da",
+    "model-00006-of-00008.safetensors": "c2fc223a88189b3950a4b737fe4c75ae40f792f2e7b30df159afe3cf392589d3",
+    "model-00007-of-00008.safetensors": "88b206c85ee08b9704d2ddb5dcf15b91e5d750884c767c29a93fc91781cb7267",
+    "model-00008-of-00008.safetensors": "996c5057f123db509d3c40c97d6e65dac35eb9ffc71f3ac324a0a531da43e112"
+  }
+}

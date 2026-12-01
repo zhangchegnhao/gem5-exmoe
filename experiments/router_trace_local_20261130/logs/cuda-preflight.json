@@ -1,0 +1,98 @@
+{
+  "timestamp_utc": "2026-11-30T10:48:24.606715+00:00",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "executable": "/home/ubuntu22/gem5/.venvs/router-trace/bin/python",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "selected_environment": {
+    "CUDA_VISIBLE_DEVICES": null,
+    "CUDA_DEVICE_ORDER": null,
+    "CUBLAS_WORKSPACE_CONFIG": null,
+    "OMP_NUM_THREADS": null,
+    "NVIDIA_TF32_OVERRIDE": null,
+    "PYTORCH_CUDA_ALLOC_CONF": null
+  },
+  "git_head": {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "returncode": 0,
+    "stdout": "580be57ba65b8d0541719782500762a2ef49ae97\n",
+    "stderr": ""
+  },
+  "git_status": {
+    "argv": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "returncode": 0,
+    "stdout": " M ../../README.md\n?? ../\n?? ../../docs/experiments/\n?? ../../experiments/router_trace_local_20261130/\n",
+    "stderr": ""
+  },
+  "packages": {
+    "argv": [
+      "/home/ubuntu22/gem5/.venvs/router-trace/bin/python",
+      "-m",
+      "pip",
+      "freeze"
+    ],
+    "returncode": 0,
+    "stdout": "accelerate==1.1.1\ncertifi==2026.11.20\ncharset-normalizer==3.5.3\nfilelock==3.16.1\nfsspec==2024.10.0\nhuggingface-hub==0.26.2\nidna==3.20\nJinja2==3.1.6\nMarkupSafe==3.0.3\nmpmath==1.3.0\nnetworkx==3.4.2\nnumpy==1.26.4\npackaging==26.4\npsutil==7.2.2\npyarrow==18.1.0\nPyYAML==6.0.4\nregex==2026.9.29\nrequests==2.34.2\nsafetensors==0.4.5\nsympy==1.13.1\ntokenizers==0.20.3\ntorch==2.5.1+cpu\ntqdm==4.70.1\ntransformers==4.46.3\ntyping_extensions==4.12.2\nurllib3==2.8.0\n",
+    "stderr": "WARNING: The directory '/home/ubuntu22/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\n"
+  },
+  "nvidia_smi": {
+    "argv": [
+      "nvidia-smi"
+    ],
+    "returncode": 9,
+    "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.\n\n",
+    "stderr": ""
+  },
+  "gpu_telemetry": {
+    "argv": [
+      "nvidia-smi",
+      "--query-gpu=index,uuid,name,driver_version,pci.bus_id,memory.total,memory.used,pstate,temperature.gpu,power.draw,power.limit,clocks.sm,clocks.mem,utilization.gpu",
+      "--format=csv"
+    ],
+    "returncode": 9,
+    "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.\n\n",
+    "stderr": ""
+  },
+  "nvidia_smi_xml": {
+    "argv": [
+      "nvidia-smi",
+      "-q",
+      "-x"
+    ],
+    "returncode": 9,
+    "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.\n\n",
+    "stderr": ""
+  },
+  "compute_processes": {
+    "argv": [
+      "nvidia-smi",
+      "--query-compute-apps=gpu_uuid,pid,process_name,used_gpu_memory",
+      "--format=csv"
+    ],
+    "returncode": 9,
+    "stdout": "NVIDIA-SMI has failed because it couldn't communicate with the NVIDIA driver. Make sure that the latest NVIDIA driver is installed and running.\n\n",
+    "stderr": ""
+  },
+  "nvcc": {
+    "argv": [
+      "nvcc",
+      "--version"
+    ],
+    "error": "[Errno 2] No such file or directory: 'nvcc'"
+  },
+  "torch": "2.5.1+cpu",
+  "transformers": "4.46.3",
+  "cuda_runtime": null,
+  "cuda_available": false,
+  "passed": false,
+  "errors": [
+    "CUDA unavailable"
+  ]
+}

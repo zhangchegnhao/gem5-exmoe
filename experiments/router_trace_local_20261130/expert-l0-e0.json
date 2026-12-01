@@ -1,0 +1,50 @@
+[
+  {
+    "batch_id": "b004-c000-g000",
+    "repeat_id": 0,
+    "decode_step": 1,
+    "token_load": 0,
+    "active_batch_size": 4,
+    "terminal_probe": false
+  },
+  {
+    "batch_id": "b004-c000-g000",
+    "repeat_id": 0,
+    "decode_step": 2,
+    "token_load": 0,
+    "active_batch_size": 4,
+    "terminal_probe": false
+  },
+  {
+    "batch_id": "b004-c000-g000",
+    "repeat_id": 0,
+    "decode_step": 3,
+    "token_load": 2,
+    "active_batch_size": 4,
+    "terminal_probe": false
+  },
+  {
+    "batch_id": "b004-c000-g000",
+    "repeat_id": 0,
+    "decode_step": 4,
+    "token_load": 1,
+    "active_batch_size": 4,
+    "terminal_probe": false
+  },
+  {
+    "batch_id": "b004-c000-g000",
+    "repeat_id": 0,
+    "decode_step": 5,
+    "token_load": 1,
+    "active_batch_size": 4,
+    "terminal_probe": false
+  },
+  {
+    "batch_id": "b004-c000-g000",
+    "repeat_id": 0,
+    "decode_step": 6,
+    "token_load": 1,
+    "active_batch_size": 4,
+    "terminal_probe": true
+  }
+]

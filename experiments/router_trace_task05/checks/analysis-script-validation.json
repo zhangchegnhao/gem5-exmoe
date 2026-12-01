@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "input_scope": "Task04 restored capacity BS64 only; not formal Task05 data",
+  "full_semantic_validation": true,
+  "independent_parquet_metrics": true,
+  "histogram_token_conservation": true,
+  "heatmap_visual_check": true,
+  "probe_excluded": true
+}

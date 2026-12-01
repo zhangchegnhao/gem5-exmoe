@@ -1,0 +1,30 @@
+{}
+total 337972
+drwxrwxrwx  13 root root      4096 Nov 20 07:55 .
+drwxr-xr-x   1 root root      4096 Nov 30 11:17 ..
+drwxr-xr-x   6 root root      4096 Nov 20 08:25 .compshare-model-preparation
+drwxr-xr-x   3 root root      4096 Oct 21 06:12 .cpod-model-import
+-rw-r--r--   1 root root         0 Feb  7  2025 .upfs_1fd5bb57-b192-4267-b1b6-605802af4d2e_2884127122442438960
+-rw-r--r--   1 root root  20971520 Feb  7  2025 .upfs_25d1594b-006f-4a20-98cb-7a83b47fd184_2334687967915122944
+-rw-r--r--   1 root root         0 Feb  7  2025 .upfs_2d155e45-19ff-4e0e-ab05-b530e76d4e9d_2357205966039081088
+-rw-r--r--   1 root root         0 Feb  7  2025 .upfs_310e8096-0e5d-43e1-91c1-7d187660e614_2357205966040129872
+-rw-r--r--   1 root root         0 Feb  7  2025 .upfs_313cc95e-e688-4132-b5e9-8a7078b15df5_2334687967915122928
+-rw-r--r--   1 root root         0 Feb  7  2025 .upfs_3efd07e3-98e5-491f-9692-b88094bfa788_2334687967923511568
+-rw-r--r--   1 root root  62914560 Feb  7  2025 .upfs_69622cf4-f480-4e3f-8175-dcbc6ef4e0ba_2884127122443487632
+-rw-r--r--   1 root root 262144000 Feb  7  2025 .upfs_8602342e-6165-4645-af3c-10ac482cb995_2334687967924560160
+-rw-r--r--   1 root root         0 Feb  7  2025 .upfs_8ccd21e2-5b35-48d2-bdc1-5a5495963f4d_2334687967909880032
+-rw-r--r--   1 root root         0 Feb  7  2025 .upfs_bf9f9d71-9233-46f5-8235-95b45e8c8770_2334687967909880016
+drwxrwxrwt   2 root root      4096 Oct 17  2024 .upfs_trash
+drwxr-xr-x 178 root root      4096 Nov 23 05:59 HuggingFace
+drwxr-xr-x 120 root root      4096 Nov 24 03:24 ModelScope
+drwx------  10 root root      4096 Nov  5 01:57 Sinapisai
+drwxr-xr-x   5 root root      4096 Mar 11  2025 comfyui
+drwxr-xr-x   5 root root      4096 Sep 16 06:28 offline
+drwxr-xr-x   3 root root      4096 Oct 17  2024 ollama
+drwxr-xr-x   4 root root      4096 Dec 15  2025 other
+drwxr-xr-x   3 root root      4096 Oct 17  2024 stable-diffusion-webui
+drwxr-xr-x 1 root root 0 Mar 10  2025 /opt/nvidia
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:03 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:04 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:05 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:06 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:07 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:08 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:09 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:10 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:11 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:12 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:13 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:14 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:15 --:--:--     0
+curl: (28) Operation timed out after 15000 milliseconds with 0 bytes received

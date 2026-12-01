@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "archive_sha256": "655c9cb39c79495c085e40c5dc9dc51e971f9709980983fdbffe59e4e9e6b21c",
+  "archive_bytes": 144512627,
+  "files": 1718,
+  "backup": "/home/ubuntu22/gem5/experiments/router_trace_pilot_task04/backup",
+  "restored": "/home/ubuntu22/gem5/experiments/router_trace_pilot_task04/restored",
+  "validated_batches": 24,
+  "parquet_files": 192,
+  "npz_files": 24,
+  "incomplete_attempts": [
+    "results/capacity-bs-016/repeat-000/fixed_active/bs-016/b016-c000-g000/attempt-000"
+  ],
+  "independent_replay_equal": true,
+  "wall_seconds": 196.98385785600112,
+  "cloud_source_preserved": true
+}

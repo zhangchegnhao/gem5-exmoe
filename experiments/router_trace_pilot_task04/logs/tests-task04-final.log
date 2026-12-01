@@ -1,0 +1,55 @@
+test_actual_reference_compares_routes_weights_and_dispatch (test_pilot_task04.PilotTask04Tests) ... ok
+test_probe_timing_forward_types_and_replay_filter (test_pilot_task04.PilotTask04Tests) ... ok
+test_reference_rejects_corrupt_observed_weight (test_pilot_task04.PilotTask04Tests) ... ok
+test_128_outputs_127_vs_128_forwards (test_pipeline.PipelineTests) ... ok
+test_2048_prompt_128_output_and_bs64_last_logits_on_tiny_model (test_pipeline.PipelineTests) ... ok
+test_active_tap_exact_logits_on_cpu_float32_and_bf16 (test_pipeline.PipelineTests) ... ok
+test_actual_forward_exact_equivalence_and_restore (test_pipeline.PipelineTests) ... ok
+test_all_prefill_eos_empty_parquet_and_tensor (test_pipeline.PipelineTests) ... ok
+test_bs1_zero_experts_and_shared (test_pipeline.PipelineTests) ... ok
+test_bs4_padding_prefill_tail_one_is_not_decode (test_pipeline.PipelineTests) ... ok
+test_cli_failure_resume_and_backup (test_pipeline.PipelineTests) ... Start repeat=0 b001-c000-g000 -> /tmp/tmpgqox_qrf/run/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000
+Validated b001-c000-g000: 72 raw rows, 6 steps
+Start repeat=0 b001-c000-g001 -> /tmp/tmpgqox_qrf/run/repeat-000/fixed_active/bs-001/b001-c000-g001/attempt-000
+Failed; committed batches retained: intentional recovery test
+Start repeat=0 b001-c000-g001 -> /tmp/tmpgqox_qrf/run/repeat-000/fixed_active/bs-001/b001-c000-g001/attempt-001
+Validated b001-c000-g001: 72 raw rows, 6 steps
+Start repeat=0 b001-c000-g002 -> /tmp/tmpgqox_qrf/run/repeat-000/fixed_active/bs-001/b001-c000-g002/attempt-000
+Validated b001-c000-g002: 72 raw rows, 6 steps
+Start repeat=0 b001-c000-g003 -> /tmp/tmpgqox_qrf/run/repeat-000/fixed_active/bs-001/b001-c000-g003/attempt-000
+Validated b001-c000-g003: 72 raw rows, 6 steps
+Start repeat=0 b004-c000-g000 -> /tmp/tmpgqox_qrf/run/repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000
+Validated b004-c000-g000: 288 raw rows, 6 steps
+Complete: 5 validated batches
+Complete: 5 validated batches
+ok
+test_compacted_cache_matches_independent_request_logits (test_pipeline.PipelineTests) ... ok
+test_decode_enabled_disabled_identical_tokens (test_pipeline.PipelineTests) ... ok
+test_eos_at_length_cap_excludes_only_ended_request_from_probe (test_pipeline.PipelineTests) ... ok
+test_existing_normalization_option_is_preserved (test_pipeline.PipelineTests) ... ok
+test_fixed_eos_is_valid_even_when_equal_pad (test_pipeline.PipelineTests) ... ok
+test_full_24_layer_60_expert_inventory_without_full_weights (test_pipeline.PipelineTests) ... ok
+test_generation_config_padding_fallback (test_pipeline.PipelineTests) ... ok
+test_guard_and_buffer_overflow (test_pipeline.PipelineTests) ... ok
+test_matrix_partition_no_cross_batch_steps (test_pipeline.PipelineTests) ... ok
+test_natural_eos_compacts_requests_and_cache (test_pipeline.PipelineTests) ... ok
+test_output_budget_one (test_pipeline.PipelineTests) ... ok
+test_parquet_npz_roundtrip_and_independent_replay (test_pipeline.PipelineTests) ... ok
+test_physical_layer_mapping_not_assumed_dense (test_pipeline.PipelineTests) ... ok
+test_prefill_last_logits_only_and_chunked_reference (test_pipeline.PipelineTests) ... ok
+test_prepare_manifest_reproducible_packing (test_pipeline.PipelineTests) ... ok
+test_repeated_runs_exact_integer_routes (test_pipeline.PipelineTests) ... ok
+test_validator_rejects_semantic_corruptions (test_pipeline.PipelineTests) ... ok
+test_independent_repeat_plan (test_readiness.ReadinessTests) ... ok
+test_nested_backup_preserves_previous_receipt (test_readiness.ReadinessTests) ... ok
+test_overhead_measurement_cpu_only (test_readiness.ReadinessTests) ... ok
+test_uint8_64_and_256_reduction_and_overflow (test_readiness.ReadinessTests) ... ok
+test_uint8_matches_uint32_with_boundaries_and_zeroes (test_readiness.ReadinessTests) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 4.487s
+
+OK
+{"status": "planned_no_model_loaded", "batches": 5, "output": "/tmp/tmpwloic10q/r0"}
+{"status": "planned_no_model_loaded", "batches": 5, "output": "/tmp/tmpwloic10q/r1"}
+{"status": "planned_no_model_loaded", "batches": 5, "output": "/tmp/tmpwloic10q/r2"}

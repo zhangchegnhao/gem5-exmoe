@@ -1,0 +1,14 @@
+test_actual_header_valid (test_extract.ExtractionTests) ... ok
+test_index_missing_tensor (test_extract.ExtractionTests) ... ok
+test_index_total_bytes (test_extract.ExtractionTests) ... ok
+test_index_wrong_shard (test_extract.ExtractionTests) ... ok
+test_missing_expert (test_extract.ExtractionTests) ... ok
+test_output_partition_coverage_and_bytes (test_extract.ExtractionTests) ... ok
+test_reject_aliasing (test_extract.ExtractionTests) ... ok
+test_reject_shape_byte_disagreement (test_extract.ExtractionTests) ... ok
+test_reject_truncated_payload (test_extract.ExtractionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK

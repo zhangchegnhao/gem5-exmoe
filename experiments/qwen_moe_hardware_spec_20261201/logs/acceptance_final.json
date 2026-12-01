@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "shards": 8,
+  "layers": 24,
+  "experts": 1464,
+  "expert_matrices": 4392,
+  "all_tensors": 4659,
+  "ffn_runtime_cases": 16,
+  "complete_moe_runtime_cases": 0,
+  "evidence_mode": "all actual headers + 14 real tensor payloads",
+  "full_shard_SHA256_verified": false,
+  "artifact_hashes": "PASS"
+}

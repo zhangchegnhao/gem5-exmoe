@@ -1,0 +1,8 @@
+{
+  "confirmed_by_user": true,
+  "target": "/home/ubuntu22/gem5/experiments/router_trace_pilot_task04/backup",
+  "restore_target": "/home/ubuntu22/gem5/experiments/router_trace_pilot_task04/restored",
+  "scope": "Pilot results, configs, provenance, environment, commands, failure evidence; checkpoint weights excluded",
+  "source_cleanup_authorized": false,
+  "instance_destruction_authorized": false
+}

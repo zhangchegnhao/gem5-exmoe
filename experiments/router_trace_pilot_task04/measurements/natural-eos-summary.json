@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "requests": [
+    {
+      "request_id": "b004-c000-g000-r000",
+      "generated_token_count": 128,
+      "first_eos_position": null,
+      "decode_forward_count": 128,
+      "stop_reason": "length"
+    },
+    {
+      "request_id": "b004-c000-g000-r001",
+      "generated_token_count": 128,
+      "first_eos_position": null,
+      "decode_forward_count": 128,
+      "stop_reason": "length"
+    },
+    {
+      "request_id": "b004-c000-g000-r002",
+      "generated_token_count": 128,
+      "first_eos_position": null,
+      "decode_forward_count": 128,
+      "stop_reason": "length"
+    },
+    {
+      "request_id": "b004-c000-g000-r003",
+      "generated_token_count": 92,
+      "first_eos_position": 92,
+      "decode_forward_count": 91,
+      "stop_reason": "eos"
+    }
+  ],
+  "active_batch_transitions": [
+    [
+      1,
+      4
+    ],
+    [
+      92,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "basis": "Task04 same allocator capacity n=1 per BS, not a new formal measurement",
+  "groups": [
+    {
+      "batch_size": 1,
+      "batches": 256,
+      "estimated_pipeline_seconds": 9005.497704192,
+      "pilot_seconds_per_batch": 35.177725407,
+      "routed_raw_with_probe": 3145728,
+      "routed_aggregate_with_probe": 47185920,
+      "normal_forwards": 32512,
+      "probes": 256
+    },
+    {
+      "batch_size": 4,
+      "batches": 64,
+      "estimated_pipeline_seconds": 2529.485567232,
+      "pilot_seconds_per_batch": 39.523211988,
+      "routed_raw_with_probe": 3145728,
+      "routed_aggregate_with_probe": 11796480,
+      "normal_forwards": 8128,
+      "probes": 64
+    },
+    {
+      "batch_size": 8,
+      "batches": 32,
+      "estimated_pipeline_seconds": 1473.067540608,
+      "pilot_seconds_per_batch": 46.033360644,
+      "routed_raw_with_probe": 3145728,
+      "routed_aggregate_with_probe": 5898240,
+      "normal_forwards": 4064,
+      "probes": 32
+    },
+    {
+      "batch_size": 16,
+      "batches": 16,
+      "estimated_pipeline_seconds": 900.857407776,
+      "pilot_seconds_per_batch": 56.303587986,
+      "routed_raw_with_probe": 3145728,
+      "routed_aggregate_with_probe": 2949120,
+      "normal_forwards": 2032,
+      "probes": 16
+    },
+    {
+      "batch_size": 32,
+      "batches": 8,
+      "estimated_pipeline_seconds": 584.139603592,
+      "pilot_seconds_per_batch": 73.017450449,
+      "routed_raw_with_probe": 3145728,
+      "routed_aggregate_with_probe": 1474560,
+      "normal_forwards": 1016,
+      "probes": 8
+    },
+    {
+      "batch_size": 64,
+      "batches": 4,
+      "estimated_pipeline_seconds": 403.797924048,
+      "pilot_seconds_per_batch": 100.949481012,
+      "routed_raw_with_probe": 3145728,
+      "routed_aggregate_with_probe": 737280,
+      "normal_forwards": 508,
+      "probes": 4
+    }
+  ],
+  "estimated_pipeline_hours": 4.138012707624445,
+  "recommended_total_budget_hours": 6,
+  "estimated_parquet_bytes": 65614204,
+  "estimated_npz_bytes": 9610920,
+  "estimated_all_batch_bytes": 159560488,
+  "unit_price": null,
+  "current_spend": null,
+  "remaining_budget": null,
+  "cost_formula": "recommended incremental budget = 6 \u00d7 hourly_rate; existing accrued cost reported separately"
+}

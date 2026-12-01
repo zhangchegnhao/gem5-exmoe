@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "repositories": [
+    "gem5-src",
+    "attacc_simulator",
+    "attacc_simulator/ramulator2"
+  ],
+  "changed": [],
+  "comparison": "raw decoded bytes; CRLF preserved"
+}

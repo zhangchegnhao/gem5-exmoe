@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "scope": "actual_dispatch_synthetic",
+  "steps": 6,
+  "layers": 3,
+  "raw_rows": 288,
+  "aggregate_rows": 144
+}

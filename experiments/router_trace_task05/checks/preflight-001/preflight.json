@@ -1,0 +1,60 @@
+{
+  "timestamp_utc": "2026-11-30T13:17:41.314843+00:00",
+  "technical_passed": false,
+  "checks": {
+    "environment": {
+      "passed": true,
+      "result": {
+        "allocator": "expandable_segments:True",
+        "gpu": {
+          "name": "NVIDIA A100-SXM4-80GB",
+          "total_memory_bytes": 85093777408,
+          "capability": [
+            8,
+            0
+          ],
+          "bf16": true,
+          "devices": 1
+        },
+        "torch": "2.5.1+cu121",
+        "transformers": "4.46.3",
+        "cuda": "12.1"
+      }
+    },
+    "gpu_free": {
+      "passed": false,
+      "error": "['15257, [Not Found], 420 MiB']"
+    },
+    "disk_30_gib": {
+      "passed": false,
+      "error": "23.000 GiB available < 30 GiB"
+    },
+    "model_snapshot_sha256": {
+      "passed": true,
+      "result": {
+        "all_weight_and_tokenizer_hashes_match_pilot": true
+      }
+    },
+    "workload_and_batches": {
+      "passed": true,
+      "result": {
+        "bundle_verified": true,
+        "all_six_batch_manifests_match": true
+      }
+    },
+    "source_and_dependencies": {
+      "passed": true,
+      "result": {
+        "files": 33,
+        "pip_check": "No broken requirements found."
+      }
+    }
+  },
+  "failed_checks": [
+    "gpu_free",
+    "disk_30_gib"
+  ],
+  "formal_collection_started": false,
+  "model_loaded": false,
+  "authorization": "NOT granted; human budget and launch approval are separate gates"
+}

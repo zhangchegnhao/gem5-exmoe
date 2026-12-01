@@ -1,0 +1,325 @@
+{
+  "passed": true,
+  "source": "/home/ubuntu22/gem5/experiments/router_trace_pilot_task04/backup/cloud-export",
+  "hashed_files": 1717,
+  "parquet_files_reloaded": 192,
+  "npz_files_reloaded": 24,
+  "committed_batches": 24,
+  "batches": [
+    {
+      "path": "results/allocator-expandable-v1/capacity-bs-001/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "f67e92b3b6fdb783072e7be0fe4806a403b5834d8f405145e842d544a097fa46"
+    },
+    {
+      "path": "results/allocator-expandable-v1/capacity-bs-004/repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 49152,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "2a435efe181696a3057d059c78a15faf6060435703b9f3f3cfa509b4912825bf"
+    },
+    {
+      "path": "results/allocator-expandable-v1/capacity-bs-008/repeat-000/fixed_active/bs-008/b008-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 98304,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "55a4438025481e5c6a44336edfae6d23f0d84d5260cf3ce2d3d5f99e40dff864"
+    },
+    {
+      "path": "results/allocator-expandable-v1/capacity-bs-016/repeat-000/fixed_active/bs-016/b016-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 196608,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "a7ff92ba133e7500ffb627efc40a0eeb55d69a768dccbe833353379d25871891"
+    },
+    {
+      "path": "results/allocator-expandable-v1/capacity-bs-032/repeat-000/fixed_active/bs-032/b032-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 393216,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "7b1920a0bc6be911b5e980187808db36d5c5acd7acdd3ff7c657f0f6161a2c2c"
+    },
+    {
+      "path": "results/allocator-expandable-v1/capacity-bs-064/repeat-000/fixed_active/bs-064/b064-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 786432,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "4f5db56df42e424b44b5adcb63cc59a18ff0604f87809a56c080a74b2eaed5bc"
+    },
+    {
+      "path": "results/allocator-expandable-v1/natural128-bs-004/repeat-000/natural_eos/bs-004/b004-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 45600,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "381df0b76a944da793ab14ff084fcdedccb73b5f8538e7d3e9214043b840b76c"
+    },
+    {
+      "path": "results/allocator-expandable-v1/overhead-bs-001/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "f67e92b3b6fdb783072e7be0fe4806a403b5834d8f405145e842d544a097fa46"
+    },
+    {
+      "path": "results/allocator-expandable-v1/overhead-bs-064/repeat-000/fixed_active/bs-064/b064-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 786432,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "4f5db56df42e424b44b5adcb63cc59a18ff0604f87809a56c080a74b2eaed5bc"
+    },
+    {
+      "path": "results/allocator-expandable-v1/short-bs-001/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 384,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "baa37a644f96a65bed2efc5ad1f6ba520cf10f93d199f95d079ce52b3d52564a"
+    },
+    {
+      "path": "results/allocator-expandable-v1/short-bs-004/repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 1536,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "5c277ca0b21b87e6d989c609e167dafcb0d7d21fda3d78dabe23454dc11a74ea"
+    },
+    {
+      "path": "results/allocator-expandable-v1/short-bs-008/repeat-000/fixed_active/bs-008/b008-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 3072,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "dfe6379bfa1193ab54c81393c26916472cacb36b88d740df867c89befec3d32e"
+    },
+    {
+      "path": "results/allocator-expandable-v1/short-bs-016/repeat-000/fixed_active/bs-016/b016-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 6144,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "919211f73e8b6f2fe78be11e1fadb817c50145b5a85379ef16c3cb6ce7bcc50e"
+    },
+    {
+      "path": "results/allocator-expandable-v1/short-bs-032/repeat-000/fixed_active/bs-032/b032-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "d2f011fa72e21cfc44397600b50dba29b8fb6e67110fc3e5823216704823a813"
+    },
+    {
+      "path": "results/allocator-expandable-v1/short-bs-064/repeat-000/fixed_active/bs-064/b064-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 24576,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "9fcebc02d50a4e86c7e8be3ff77bb650b502652a1b2b2d46f8fcf68013d29392"
+    },
+    {
+      "path": "results/capacity-bs-001/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 12288,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "f67e92b3b6fdb783072e7be0fe4806a403b5834d8f405145e842d544a097fa46"
+    },
+    {
+      "path": "results/capacity-bs-004/repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 49152,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "2a435efe181696a3057d059c78a15faf6060435703b9f3f3cfa509b4912825bf"
+    },
+    {
+      "path": "results/capacity-bs-008/repeat-000/fixed_active/bs-008/b008-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 128,
+        "layers": 24,
+        "raw_rows": 98304,
+        "aggregate_rows": 184320
+      },
+      "replay_points": 127,
+      "replay_sha256": "55a4438025481e5c6a44336edfae6d23f0d84d5260cf3ce2d3d5f99e40dff864"
+    },
+    {
+      "path": "results/eos-padding-diagnostic",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 960,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "51f16f110054f99e6ee2d4cd4756b410a06e848a1495f98db777bf8fff1c0024"
+    },
+    {
+      "path": "results/short-bs-001/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 384,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "baa37a644f96a65bed2efc5ad1f6ba520cf10f93d199f95d079ce52b3d52564a"
+    },
+    {
+      "path": "results/short-bs-004/repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 1536,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "5c277ca0b21b87e6d989c609e167dafcb0d7d21fda3d78dabe23454dc11a74ea"
+    },
+    {
+      "path": "results/short-bs-008/repeat-000/fixed_active/bs-008/b008-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 3072,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "dfe6379bfa1193ab54c81393c26916472cacb36b88d740df867c89befec3d32e"
+    },
+    {
+      "path": "results/short-bs-016/repeat-000/fixed_active/bs-016/b016-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 4,
+        "layers": 24,
+        "raw_rows": 6144,
+        "aggregate_rows": 5760
+      },
+      "replay_points": 3,
+      "replay_sha256": "919211f73e8b6f2fe78be11e1fadb817c50145b5a85379ef16c3cb6ce7bcc50e"
+    },
+    {
+      "path": "results/standard128-bs-001/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "validation": {
+        "passed": true,
+        "scope": "actual_dispatch_checkpoint",
+        "steps": 127,
+        "layers": 24,
+        "raw_rows": 12192,
+        "aggregate_rows": 182880
+      },
+      "replay_points": 127,
+      "replay_sha256": "f67e92b3b6fdb783072e7be0fe4806a403b5834d8f405145e842d544a097fa46"
+    }
+  ],
+  "incomplete_attempts": [
+    "results/capacity-bs-016/repeat-000/fixed_active/bs-016/b016-c000-g000/attempt-000"
+  ]
+}

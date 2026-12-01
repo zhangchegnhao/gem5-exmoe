@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "experiment_id": "task04-short-bs016",
+  "dataset_id": "mixed-open-v1",
+  "backend": "qwen",
+  "purpose": "smoke",
+  "seed": 20261130,
+  "prompt_length": 2048,
+  "decode": {
+    "output_tokens": 4,
+    "terminal_probe": true,
+    "mode": "fixed_active",
+    "prefill_chunk": 256,
+    "eos_ids": [
+      151643,
+      151645
+    ]
+  },
+  "batch_sizes": [
+    16
+  ],
+  "repeats": 1,
+  "audit": true,
+  "trace_enabled": true,
+  "max_buffer_bytes": 67108864,
+  "mock_layers": 3,
+  "mock_experts": 8,
+  "mock_top_k": 4,
+  "max_batches_per_size": 1
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "router-trace/1.0",
+  "files": {
+    "prefill_summary.json": "276a3fbccd5093d7bd1206280ab2203aa9153795026ca2c6bc123c400ca628da",
+    "adapter.patch": "cebc1c774c1191e007d78952df5b27745d4a0047b39995eff75afe28d64e66f1",
+    "manifest.json": "c3b95e609e2f8e0123204e96f8b7a208324e7cce1936722fcfa68cfd76d806c4",
+    "validation/report.json": "087238a9cd59ceeae1742fda6207b993a4170c5e2250bd2abac5dbaec02e3a30",
+    "validation/dispatch_witness.parquet": "fe74a9a53380310c5f4685a6f3d474b76138a7656b71f2799878c23292aa8830",
+    "validation/aggregate_step1.csv": "b5c89f3fc7d69741089b85429435add0c9608aff849dd5aa207c5cc7ed39e04f",
+    "validation/raw_step1.csv": "672f60862f714a070e82a59d4180580aeeccdfffb0b76305aadaab4b721e0090",
+    "stats/expert_load.parquet": "906e69601873a55cece14d9c1bfcff2e5db5212f362cdede717f2ade7d35a000",
+    "stats/shared_load.parquet": "7671c2602277b9ed7bee26e03cfb37bac6f9a4febe103fb2afb18a7af97537c8",
+    "stats/load_tensor.npz": "46f43c1d9c846815e856970647e7d9422baaacd7c8541b91c53976c4dfb214f5",
+    "traces/requests.parquet": "efd7601401e501e87e2d9f52ce7ee1608d6cd92a77a854eaff21dcded06c7b3a",
+    "traces/tokens.parquet": "353efc781d2e32f6b187c34295997d36975f257a63013ebd5c3c02b445f70f00",
+    "traces/steps.parquet": "d02a9d7062f7db1353748015b955137e9a48690a90da3636921ad5449229182a",
+    "traces/raw_shared/part-00000.parquet": "201ff15c40d8620b7573bbac191cd14fb755a152b40f697679d64661f48adb9c",
+    "traces/raw_routes/part-00000.parquet": "18816bd681e1de11ba1827da0534240fa326e80bf26875225ac8b96da8523bd7"
+  }
+}

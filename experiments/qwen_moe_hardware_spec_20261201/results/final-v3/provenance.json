@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "model_id": "Qwen/Qwen1.5-MoE-A2.7B",
+  "model_revision": "1a758c50ecb6350748b9ce0a99d2352fd9fc11c9",
+  "implementation": "Transformers v4.46.3",
+  "python": "3.10.12",
+  "torch": "2.5.1+cpu",
+  "safetensors": "0.4.5",
+  "evidence": "all actual shard headers fetched via verified HTTP Range; 14 full tensor payloads sampled; full shard SHA256 NOT verified",
+  "range_evidence": true,
+  "source_sha256": {
+    "LICENSE": "6e521a32ba6661de2b3e7b1cd27d7e1e9b8ff99633c79462a23284cac13c8b8d",
+    "README.md": "793525668ba598ff2c3ff8731ecc548ef212bb46ca918fd6f118b2785861c142",
+    "config.json": "d0b1cd8f35beccb75211c06940da3274ea986363792ab0ececb60d4ec03dd8c6",
+    "configuration_qwen2_moe.py": "c13a485fd516eb1a586b5112304c44280a71e5be8a3efef7cf85302edb2b762a",
+    "model.safetensors.index.json": "ece1b223efe32f4349d0dfa2a522249ac10bcb89369ed25b222c35175cd90b53",
+    "model_api.json": "f1ca37665f9c6afec8bb1ced12e9c3970b31d24013b1b110d0c8ca37b2b1198b",
+    "modeling_qwen2_moe.py": "cbe519cba783a4f3f2909396c66687b703a1f88c7ec4fc31909639abca382391",
+    "range_manifest.json": "1eba997d1ce4248945d5457c9ab4f905b07cda01f87a1e2ceeeae25d70955520"
+  },
+  "source_class_line_ranges": {
+    "Qwen2MoeRMSNorm": [
+      148,
+      165
+    ],
+    "Qwen2MoeRotaryEmbedding": [
+      169,
+      253
+    ],
+    "Qwen2MoeMLP": [
+      293,
+      305
+    ],
+    "Qwen2MoeAttention": [
+      322,
+      429
+    ],
+    "Qwen2MoeFlashAttention2": [
+      433,
+      549
+    ],
+    "Qwen2MoeSdpaAttention": [
+      553,
+      646
+    ],
+    "Qwen2MoeSparseMoeBlock": [
+      656,
+      715
+    ],
+    "Qwen2MoeDecoderLayer": [
+      718,
+      813
+    ],
+    "Qwen2MoePreTrainedModel": [
+      837,
+      856
+    ],
+    "Qwen2MoeModel": [
+      941,
+      1255
+    ],
+    "Qwen2MoeForCausalLM": [
+      1258,
+      1398
+    ],
+    "Qwen2MoeForSequenceClassification": [
+      1417,
+      1503
+    ],
+    "Qwen2MoeForTokenClassification": [
+      1514,
+      1592
+    ],
+    "Qwen2MoeForQuestionAnswering": [
+      1603,
+      1680
+    ]
+  },
+  "shards": [
+    {
+      "file": "model-00001-of-00008.safetensors",
+      "sha256": "44f12f5b3d4e8eebeb55fa733e9dbbd7e119c9bf1502251638223e0dc2a926f0",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 3999614664,
+      "header_and_prefix_bytes": 71368,
+      "header_sha256": "e50d8a1a5e1aa8f9bafe637659dc7ec31d07e58b720205ba002547f12773ba2f"
+    },
+    {
+      "file": "model-00002-of-00008.safetensors",
+      "sha256": "20a99873170c32cd91b489a10ab9408ca73d3f20cf5f57370cf31699aaf2d266",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 3999385424,
+      "header_and_prefix_bytes": 83792,
+      "header_sha256": "61c3fd719c7434355ba7cd40700f247f9d2226fe53d6bf7e912e4db5229104fe"
+    },
+    {
+      "file": "model-00003-of-00008.safetensors",
+      "sha256": "e0b7cd920fc98f99e1d83ea856e73f451029ed16dba7ff83b4b839e77ba2d229",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 3988628968,
+      "header_and_prefix_bytes": 83432,
+      "header_sha256": "b8301be7894c7d9b3a8e12e2e28f0b57cd1030c0bfe71a746032575451d44820"
+    },
+    {
+      "file": "model-00004-of-00008.safetensors",
+      "sha256": "e2be2af186e5c042e2246947d13640df5bd4ed59512932573996aca155b8e9a9",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 3999386088,
+      "header_and_prefix_bytes": 84456,
+      "header_sha256": "20f629770693bfdac68f75cd855b3a298775eb3d262f709ad71072cde2360af1"
+    },
+    {
+      "file": "model-00005-of-00008.safetensors",
+      "sha256": "3b75e01d4df9de74823e146a2c1e8826c80f838dcc7d1bd3bf376b68b8a527da",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 3988629648,
+      "header_and_prefix_bytes": 84112,
+      "header_sha256": "247ad1fd8519ffa89ee9c68c86cb8f4455258a3edc823779123e4656b12aa2a4"
+    },
+    {
+      "file": "model-00006-of-00008.safetensors",
+      "sha256": "c2fc223a88189b3950a4b737fe4c75ae40f792f2e7b30df159afe3cf392589d3",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 3999386104,
+      "header_and_prefix_bytes": 84472,
+      "header_sha256": "39b91691395941e553fb1d0b57716b17cf38c6a720bf5288570ca3ed3c98c170"
+    },
+    {
+      "file": "model-00007-of-00008.safetensors",
+      "sha256": "88b206c85ee08b9704d2ddb5dcf15b91e5d750884c767c29a93fc91781cb7267",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 3988629648,
+      "header_and_prefix_bytes": 84112,
+      "header_sha256": "f0d83c34f65aeebb7075926b9d58179fb7f1008e4d5c188ef9fa80a4cedf9fa8"
+    },
+    {
+      "file": "model-00008-of-00008.safetensors",
+      "sha256": "996c5057f123db509d3c40c97d6e65dac35eb9ffc71f3ac324a0a531da43e112",
+      "official_sha256_match": null,
+      "sha256_status": "official expected digest only; full payload not fetched",
+      "file_bytes": 668484400,
+      "header_and_prefix_bytes": 816,
+      "header_sha256": "46bac60b9f592c76ac17d7b7b81247ec3470acb6a3ff6e78dff1da1f667a838f"
+    }
+  ],
+  "metadata_git_blob_verification": "config/index/LICENSE/README match official API blob IDs",
+  "audit_script_sha256": {
+    "extract.py": "dcd90e4546494ef53fcb1361e5f1547f211ab16f8fd2dc5ae01c3320d5bc140a",
+    "fetch.py": "8bebaf11d1bf15e8dfa96a1c96a816736fcd6713d700e42660f959a3ecbb0599",
+    "fetch_chunks.py": "c0c753c4d36d35bd2ad1a2a600e7f482163749907704395a81066e0ab476fc15",
+    "fetch_ranges.py": "7eaef0307a2c4c282a554fb2e17b1edbbb808102240ea1f47ee476f6a9a755b9",
+    "probe.py": "e88a3d4cc9f7c46ee7d842899a61d417cc3cfd8866ebf1a7a1e492f33078c42c",
+    "range_inventory.py": "633dbbcf3653512bb8e846fd7153bf9773a795540b4cde4f656c0f4d02841285",
+    "report.py": "4920bb928499a60ffaef487f4abcc21a0b9f267e7372dc5fa8e7bdaa6b8f31e9",
+    "validate_results.py": "818be1fa75180d8892de3805943aa14241fe3df7c7a6bada5485480f200c4e97"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "provenance": "provenance.json",
+  "evidence_kind": "derived from actual serialized tensor shape/dtype and byte offsets",
+  "one_routed_expert": {
+    "parameters": 8650752,
+    "bytes": 17301504,
+    "MiB": 16.5,
+    "GiB": 0.01611328125,
+    "GB_decimal": 0.017301504
+  },
+  "one_shared_expert": {
+    "parameters": 34603008,
+    "bytes": 69206016,
+    "MiB": 66.0,
+    "GiB": 0.064453125,
+    "GB_decimal": 0.069206016
+  },
+  "categories": {
+    "non_moe": {
+      "parameters": 1025230848,
+      "bytes": 2050461696,
+      "tensors": 219,
+      "MiB": 1955.47265625,
+      "GiB": 1.9096412658691406,
+      "GB_decimal": 2.050461696
+    },
+    "routed_experts": {
+      "parameters": 12457082880,
+      "bytes": 24914165760,
+      "tensors": 4320,
+      "MiB": 23760.0,
+      "GiB": 23.203125,
+      "GB_decimal": 24.91416576
+    },
+    "routers": {
+      "parameters": 2949120,
+      "bytes": 5898240,
+      "tensors": 24,
+      "MiB": 5.625,
+      "GiB": 0.0054931640625,
+      "GB_decimal": 0.00589824
+    },
+    "shared_experts": {
+      "parameters": 830472192,
+      "bytes": 1660944384,
+      "tensors": 72,
+      "MiB": 1584.0,
+      "GiB": 1.546875,
+      "GB_decimal": 1.660944384
+    },
+    "shared_gates": {
+      "parameters": 49152,
+      "bytes": 98304,
+      "tensors": 24,
+      "MiB": 0.09375,
+      "GiB": 9.1552734375e-05,
+      "GB_decimal": 9.8304e-05
+    }
+  },
+  "per_layer": [
+    {
+      "layer": 0,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 1,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 2,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 3,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 4,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 5,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 6,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 7,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 8,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 9,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 10,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 11,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 12,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 13,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 14,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 15,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 16,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 17,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 18,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 19,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 20,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 21,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 22,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    },
+    {
+      "layer": 23,
+      "routed_bytes": 1038090240,
+      "shared_bytes": 69206016,
+      "expert_total_bytes": 1107296256,
+      "router_bytes": 245760,
+      "shared_gate_bytes": 4096
+    }
+  ],
+  "all_experts": {
+    "bytes": 26575110144,
+    "MiB": 25344.0,
+    "GiB": 24.75,
+    "GB_decimal": 26.575110144
+  },
+  "all_model": {
+    "parameters": 14315784192,
+    "bytes": 28631568384,
+    "MiB": 27305.19140625,
+    "GiB": 26.665225982666016,
+    "GB_decimal": 28.631568384
+  },
+  "checkpoint_files": {
+    "bytes": 28632144944,
+    "MiB": 27305.741256713867,
+    "GiB": 26.665762946009636,
+    "GB_decimal": 28.632144944
+  },
+  "exclusions": [
+    "KV cache",
+    "activation/scratch buffers",
+    "ECC",
+    "alignment/padding",
+    "replication",
+    "allocator overhead",
+    "metadata except checkpoint_files"
+  ],
+  "active_ffn_weights_per_token_per_layer": {
+    "bytes": 138412032,
+    "MiB": 132.0,
+    "GiB": 0.12890625,
+    "GB_decimal": 0.138412032
+  },
+  "active_weight_note": "Unique active FFN payload, not measured traffic; caching and batching change traffic.",
+  "ffn_macs_per_token_per_layer": 69206016
+}

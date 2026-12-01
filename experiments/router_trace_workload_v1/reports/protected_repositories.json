@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "repositories": {
+    "gem5-src": {
+      "status_unchanged": true,
+      "tracked_diff_unchanged": true
+    },
+    "attacc_simulator": {
+      "status_unchanged": true,
+      "tracked_diff_unchanged": true
+    },
+    "attacc_simulator/ramulator2": {
+      "status_unchanged": true,
+      "tracked_diff_unchanged": true
+    }
+  }
+}

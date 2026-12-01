@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "batches": 380,
+  "points_per_batch": 127,
+  "total_points": 48260,
+  "physical_layer_id": 0,
+  "expert_id": 0,
+  "terminal_probe_included": false,
+  "csv_sha256": "339870dff820b12b241f22cc72104def5492e18381050f0296b24dfcedb0fb9c"
+}

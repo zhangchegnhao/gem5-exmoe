@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "identical_files": {
+    "selected_documents.jsonl": "3a99b538cc8966713a2282672b69e975c9d677145736052f96998365be4ec60e",
+    "integrity_report.json": "f299adb40c378cbebfa0d9b2add138a1d3e795aa3ed6daa01df6665a0dfb30bc",
+    "dataset_config.json": "7f0a2cc89a50c4f4f97e47d430e4553322c09a29b132c410b1a7b0cc44cb7751",
+    "prompt_manifest.json": "afbb4c6382624a13867eff23412768aaa22d1ada05178a6eef45c1a304395ea5",
+    "config/qwen_capacity_pilot.json": "0f3d1d2ee647c7565156a20f7caddd571fde8ab0fc2d9b0455954654448009f1",
+    "config/qwen_smoke.json": "e4c460b89d7b5c4960dbb6ceaff349b4c197e5289ed34a669c041efa48c9d699",
+    "config/qwen_bs64_stress.json": "94ad6e1b7f833df1faac7db815599b874e0a7a56b4407282578aa681bae7089d",
+    "config/qwen_full.json": "90280cfe97f3831cc0cbf801a10fa72d75eabdae9a8d922f74c7209c8154331b",
+    "batches/bs-064.json": "cbfddfd26aaa3dc4c60121de5a21769157ebc04e1405691456b994c36a0f49c7",
+    "batches/bs-032.json": "c2ecf3587ab8d93401f101ee9e441807652666b473f7b3b7012316ee3f8805fb",
+    "batches/bs-008.json": "c5e05960f0cd0e4a188259003cb6369052a3bd58b66dca7ea6622e3b79f8f0a6",
+    "batches/bs-004.json": "406c49d2bbc4262db809a3ad5aede10c0ac00c5786d584d1ee776c9f9a6f88ab",
+    "batches/bs-001.json": "de044f2c0817d70d26c1186ce7d72d702dd8836a8c345b7b9a73d26c92ddd6bf",
+    "batches/bs-016.json": "a5ef50f478229217ccfa6e458c20606251b76d391676d5a73de05a45d44f7f91"
+  }
+}

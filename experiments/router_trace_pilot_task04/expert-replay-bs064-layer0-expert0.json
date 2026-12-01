@@ -1,0 +1,1024 @@
+{
+  "source": "experiments/router_trace_pilot_task04/restored/results/allocator-expandable-v1/capacity-bs-064/repeat-000/fixed_active/bs-064/b064-c000-g000/attempt-000",
+  "batch_id": "b064-c000-g000",
+  "repeat_id": 0,
+  "probe_excluded": true,
+  "rows": [
+    {
+      "decode_step": 1,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 2,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 3,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 4,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 5,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 6,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 7,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 8,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 9,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 10,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 11,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 12,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 13,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 14,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 15,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 16,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 17,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 18,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 19,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 20,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 21,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 22,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 8,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 23,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 8,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 24,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 25,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 26,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 27,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 28,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 29,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 30,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 31,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 32,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 33,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 34,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 0,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 35,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 36,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 37,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 38,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 0,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 39,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 40,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 41,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 42,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 43,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 44,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 45,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 46,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 47,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 48,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 49,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 50,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 51,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 52,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 53,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 54,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 55,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 56,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 57,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 58,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 59,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 60,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 61,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 62,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 63,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 64,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 65,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 66,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 67,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 68,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 69,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 70,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 71,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 72,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 73,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 74,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 75,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 76,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 77,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 78,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 79,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 80,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 81,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 82,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 83,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 84,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 8,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 85,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 86,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 87,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 88,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 89,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 90,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 91,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 92,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 93,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 94,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 95,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 96,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 97,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 98,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 99,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 100,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 101,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 102,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 103,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 104,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 105,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 106,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 107,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 108,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 109,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 4,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 110,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 111,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 112,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 8,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 113,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 114,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 115,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 116,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 117,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 7,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 118,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 1,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 119,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 10,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 120,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 121,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 122,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 2,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 123,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 9,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 124,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 125,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 3,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 126,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 6,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    },
+    {
+      "decode_step": 127,
+      "layer_id": 0,
+      "expert_id": 0,
+      "token_load": 5,
+      "active_batch_size": 64,
+      "terminal_probe": false
+    }
+  ]
+}

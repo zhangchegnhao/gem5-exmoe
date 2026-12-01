@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "file_count": 18,
+  "byte_identical": {
+    "artifact_hashes.json": true,
+    "ce_dp_pim_compatibility.md": true,
+    "expert_architecture.json": true,
+    "expert_ffn_structure.json": true,
+    "expert_matrix_shapes.json": true,
+    "expert_precision_report.json": true,
+    "expert_storage_report.json": true,
+    "model-00001-of-00008.safetensors.header.json": true,
+    "model-00002-of-00008.safetensors.header.json": true,
+    "model-00003-of-00008.safetensors.header.json": true,
+    "model-00004-of-00008.safetensors.header.json": true,
+    "model-00005-of-00008.safetensors.header.json": true,
+    "model-00006-of-00008.safetensors.header.json": true,
+    "model-00007-of-00008.safetensors.header.json": true,
+    "model-00008-of-00008.safetensors.header.json": true,
+    "provenance.json": true,
+    "qwen_moe_hardware_spec.md": true,
+    "runtime_probe.json": true
+  }
+}

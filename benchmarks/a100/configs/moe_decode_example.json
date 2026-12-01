@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "description": "Synthetic MoE-like dimensions (H=4096, I=14336, Q=32, KV=8, D=128, E=8, top2); random weights, no downloaded model, no model accuracy or end-to-end claim. Edit to your selected model.",
+  "seed": 20261125,
+  "dtype": "float16",
+  "attention_backend": "flash",
+  "measurement": {"warmup": 20, "samples": 30, "inner_iterations": 10, "max_memory_fraction": 0.7},
+  "suites": [
+    {"name": "qkv", "kind": "gemm", "m": [1, 8, 32, 128], "k": 4096, "n": 6144},
+    {"name": "output_projection", "kind": "gemm", "m": [1, 8, 32, 128], "k": 4096, "n": 4096},
+    {"name": "decode_attention", "kind": "attention", "batch": [1, 4], "context": [128, 2048, 8192], "q_heads": 32, "kv_heads": 8, "head_dim": 128},
+    {"name": "router", "kind": "router", "tokens": [1, 8, 32, 128], "hidden": 4096, "experts": 8, "top_k": 2},
+    {"name": "expert", "kind": "expert", "tokens": [1, 2, 8, 32, 128], "hidden": 4096, "intermediate": 14336},
+    {"name": "dispatch", "kind": "dispatch", "tokens": [1, 8, 32, 128], "hidden": 4096, "experts": 8, "top_k": 2, "routing": ["balanced", "skewed"]},
+    {"name": "combine", "kind": "combine", "tokens": [1, 8, 32, 128], "hidden": 4096, "experts": 8, "top_k": 2, "routing": ["balanced", "skewed"]}
+  ]
+}

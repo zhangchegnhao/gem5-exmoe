@@ -1,0 +1,18 @@
+--- upstream.forward
++++ observed.forward
+@@ -11,6 +11,7 @@
+         routing_weights /= routing_weights.sum(dim=-1, keepdim=True)
+     # we cast back to the input dtype
+     routing_weights = routing_weights.to(hidden_states.dtype)
++    self._trace_collector.capture(self._trace_layer, selected_experts, routing_weights, batch_size, sequence_length)
+ 
+     final_hidden_states = torch.zeros(
+         (batch_size * sequence_length, hidden_dim), dtype=hidden_states.dtype, device=hidden_states.device
+@@ -24,6 +25,7 @@
+     for expert_idx in range(self.num_experts):
+         expert_layer = self.experts[expert_idx]
+         idx, top_x = torch.where(expert_mask[expert_idx])
++        self._trace_collector.witness(self._trace_layer, expert_idx, top_x, idx)
+ 
+         # Index the correct hidden states and compute the expert hidden state for
+         # the current expert. We need to make sure to multiply the output hidden

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "protected_repositories_unchanged": true,
+  "core_collector_files_unchanged": 33,
+  "plan_batches": 380,
+  "all_frozen_batches_match": true,
+  "python_syntax": true,
+  "unauthorized_launch_rejected": true,
+  "report_links_valid": 8,
+  "formal_collection_started": false
+}

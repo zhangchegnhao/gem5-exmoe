@@ -1,0 +1,818 @@
+{
+  "groups": [
+    {
+      "batch_size": 1,
+      "status": "validated",
+      "attempt": "/data/router-task04/results/allocator-expandable-v1/capacity-bs-001/repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+      "memory": {
+        "peak_allocated_bytes": 29080050688,
+        "peak_reserved_bytes": 29219618816,
+        "driver_free_bytes_at_batch_end": 55330078720,
+        "total_bytes": 85093777408
+      },
+      "memory_phases": {
+        "prefill": {
+          "peak_allocated_bytes": 29058813952,
+          "peak_reserved_bytes": 29156704256,
+          "allocated_bytes_at_end": 29042803200,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 29079825408,
+          "peak_reserved_bytes": 29219618816,
+          "allocated_bytes_at_end": 29070895104,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 29080050688,
+          "peak_reserved_bytes": 29219618816,
+          "allocated_bytes_at_end": 29071116288,
+          "inactive_split_bytes": 0
+        }
+      },
+      "timings_ns": {
+        "prefill_and_first_sample_wall_ns": 2860606114,
+        "decode_and_sampling_wall_ns": 25600052366,
+        "normal_decode_and_sampling_wall_ns": 25400904956,
+        "terminal_probe_wall_ns": 198735025,
+        "trace_materialize_wall_ns": 51570115,
+        "bulk_transfer_and_list_wall_ns": 34697321,
+        "row_construction_wall_ns": 16842293,
+        "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+      },
+      "model_parameter_bytes": 28631568384,
+      "kv_bytes": 427819008,
+      "artifact_write_ns": 681235092,
+      "aggregation_validation_ns": 831062835,
+      "artifact_verify_ns": 2632998378,
+      "artifact_hash_ns": 1531667,
+      "final_matrix_validation_ns": 2497433778,
+      "parquet_bytes": 82692,
+      "npz_bytes": 16126,
+      "all_batch_files_bytes": 279003,
+      "pipeline_wall_ns": 35177725407,
+      "timing_sample_count": 1,
+      "oom": false,
+      "router_statistics_passed": true,
+      "overhead": {
+        "passed": true,
+        "measured_pairs": 3,
+        "discarded_warmup_pairs": 1,
+        "records": [
+          {
+            "pair": 1,
+            "off": {
+              "wall_ns": 28244801683,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 2587043468,
+                "decode_and_sampling_wall_ns": 25654456128,
+                "normal_decode_and_sampling_wall_ns": 25452874197,
+                "terminal_probe_wall_ns": 200962897,
+                "trace_materialize_wall_ns": 3000,
+                "bulk_transfer_and_list_wall_ns": 0,
+                "row_construction_wall_ns": 0,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 29076905984,
+              "peak_reserved_bytes": 29219618816,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 29058813952,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29042803200,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 29076705280,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29067773952,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 29076905984,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29067970560,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "on": {
+              "wall_ns": 28765742411,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 2587895548,
+                "decode_and_sampling_wall_ns": 26123763777,
+                "normal_decode_and_sampling_wall_ns": 25917136529,
+                "terminal_probe_wall_ns": 205594097,
+                "trace_materialize_wall_ns": 48305522,
+                "bulk_transfer_and_list_wall_ns": 34005422,
+                "row_construction_wall_ns": 14267289,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 29080050688,
+              "peak_reserved_bytes": 29219618816,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 29058813952,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29042803200,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 29079825408,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29070895104,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 29080050688,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29071116288,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "relative_wall_overhead": 0.018443773613519232
+          },
+          {
+            "pair": 2,
+            "off": {
+              "wall_ns": 28034939951,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 2566432155,
+                "decode_and_sampling_wall_ns": 25465193090,
+                "normal_decode_and_sampling_wall_ns": 25266334660,
+                "terminal_probe_wall_ns": 198222934,
+                "trace_materialize_wall_ns": 2843,
+                "bulk_transfer_and_list_wall_ns": 0,
+                "row_construction_wall_ns": 0,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 29076905984,
+              "peak_reserved_bytes": 29219618816,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 29058813952,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29042803200,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 29076705280,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29067773952,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 29076905984,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29067970560,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "on": {
+              "wall_ns": 29253801772,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 2758002942,
+                "decode_and_sampling_wall_ns": 26440584492,
+                "normal_decode_and_sampling_wall_ns": 26233863377,
+                "terminal_probe_wall_ns": 206297171,
+                "trace_materialize_wall_ns": 48692303,
+                "bulk_transfer_and_list_wall_ns": 34120405,
+                "row_construction_wall_ns": 14536426,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 29080050688,
+              "peak_reserved_bytes": 29219618816,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 29058813952,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29042803200,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 29079825408,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29070895104,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 29080050688,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29071116288,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "relative_wall_overhead": 0.04347652690287007
+          },
+          {
+            "pair": 3,
+            "off": {
+              "wall_ns": 28748379033,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 2612201130,
+                "decode_and_sampling_wall_ns": 26132881254,
+                "normal_decode_and_sampling_wall_ns": 25931631405,
+                "terminal_probe_wall_ns": 200621366,
+                "trace_materialize_wall_ns": 3100,
+                "bulk_transfer_and_list_wall_ns": 0,
+                "row_construction_wall_ns": 0,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 29076905984,
+              "peak_reserved_bytes": 29219618816,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 29058813952,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29042803200,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 29076705280,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29067773952,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 29076905984,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29067970560,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "on": {
+              "wall_ns": 28708212931,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 2699896676,
+                "decode_and_sampling_wall_ns": 25953249915,
+                "normal_decode_and_sampling_wall_ns": 25751425432,
+                "terminal_probe_wall_ns": 201368394,
+                "trace_materialize_wall_ns": 48949650,
+                "bulk_transfer_and_list_wall_ns": 34442178,
+                "row_construction_wall_ns": 14473735,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 29080050688,
+              "peak_reserved_bytes": 29219618816,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 29058813952,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29042803200,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 29079825408,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29070895104,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 29080050688,
+                  "peak_reserved_bytes": 29219618816,
+                  "allocated_bytes_at_end": 29071116288,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "relative_wall_overhead": -0.0013971605826503808
+          }
+        ],
+        "median_relative_wall_overhead": 0.018443773613519232,
+        "scope": "includes adapter setup, forward, sampling and trace materialization; excludes artifact writer; no GPU throughput claim"
+      },
+      "median_normal_decode_overhead": 0.018240074908896453
+    },
+    {
+      "batch_size": 4,
+      "status": "validated",
+      "attempt": "/data/router-task04/results/allocator-expandable-v1/capacity-bs-004/repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000",
+      "memory": {
+        "peak_allocated_bytes": 30390459392,
+        "peak_reserved_bytes": 30654070784,
+        "driver_free_bytes_at_batch_end": 53895626752,
+        "total_bytes": 85093777408
+      },
+      "memory_phases": {
+        "prefill": {
+          "peak_allocated_bytes": 30314977792,
+          "peak_reserved_bytes": 30444355584,
+          "allocated_bytes_at_end": 30250910208,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 30389632000,
+          "peak_reserved_bytes": 30654070784,
+          "allocated_bytes_at_end": 30353912832,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 30390459392,
+          "peak_reserved_bytes": 30654070784,
+          "allocated_bytes_at_end": 30354723840,
+          "inactive_split_bytes": 0
+        }
+      },
+      "timings_ns": {
+        "prefill_and_first_sample_wall_ns": 2894022155,
+        "decode_and_sampling_wall_ns": 28827985626,
+        "normal_decode_and_sampling_wall_ns": 28603765242,
+        "terminal_probe_wall_ns": 223775232,
+        "trace_materialize_wall_ns": 97123141,
+        "bulk_transfer_and_list_wall_ns": 35877474,
+        "row_construction_wall_ns": 61125413,
+        "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+      },
+      "model_parameter_bytes": 28631568384,
+      "kv_bytes": 1711276032,
+      "artifact_write_ns": 756870491,
+      "aggregation_validation_ns": 940216950,
+      "artifact_verify_ns": 2999283936,
+      "artifact_hash_ns": 1586515,
+      "final_matrix_validation_ns": 2980590495,
+      "parquet_bytes": 181812,
+      "npz_bytes": 33542,
+      "all_batch_files_bytes": 436452,
+      "pipeline_wall_ns": 39523211988,
+      "timing_sample_count": 1,
+      "oom": false,
+      "router_statistics_passed": true
+    },
+    {
+      "batch_size": 8,
+      "status": "validated",
+      "attempt": "/data/router-task04/results/allocator-expandable-v1/capacity-bs-008/repeat-000/fixed_active/bs-008/b008-c000-g000/attempt-000",
+      "memory": {
+        "peak_allocated_bytes": 32137671680,
+        "peak_reserved_bytes": 32732348416,
+        "driver_free_bytes_at_batch_end": 51817349120,
+        "total_bytes": 85093777408
+      },
+      "memory_phases": {
+        "prefill": {
+          "peak_allocated_bytes": 31990057984,
+          "peak_reserved_bytes": 32291946496,
+          "allocated_bytes_at_end": 31861719552,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 32136041472,
+          "peak_reserved_bytes": 32732348416,
+          "allocated_bytes_at_end": 32064603136,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 32137671680,
+          "peak_reserved_bytes": 32732348416,
+          "allocated_bytes_at_end": 32066200576,
+          "inactive_split_bytes": 0
+        }
+      },
+      "timings_ns": {
+        "prefill_and_first_sample_wall_ns": 3177597593,
+        "decode_and_sampling_wall_ns": 32440656689,
+        "normal_decode_and_sampling_wall_ns": 32188206474,
+        "terminal_probe_wall_ns": 252001977,
+        "trace_materialize_wall_ns": 162096717,
+        "bulk_transfer_and_list_wall_ns": 38623939,
+        "row_construction_wall_ns": 123096875,
+        "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+      },
+      "model_parameter_bytes": 28631568384,
+      "kv_bytes": 3422552064,
+      "artifact_write_ns": 978984252,
+      "aggregation_validation_ns": 1245469630,
+      "artifact_verify_ns": 3983065548,
+      "artifact_hash_ns": 1758105,
+      "final_matrix_validation_ns": 4011481450,
+      "parquet_bytes": 297007,
+      "npz_bytes": 45473,
+      "all_batch_files_bytes": 617933,
+      "pipeline_wall_ns": 46033360644,
+      "timing_sample_count": 1,
+      "oom": false,
+      "router_statistics_passed": true
+    },
+    {
+      "batch_size": 16,
+      "status": "validated",
+      "attempt": "/data/router-task04/results/allocator-expandable-v1/capacity-bs-016/repeat-000/fixed_active/bs-016/b016-c000-g000/attempt-000",
+      "memory": {
+        "peak_allocated_bytes": 35632096256,
+        "peak_reserved_bytes": 36656119808,
+        "driver_free_bytes_at_batch_end": 47893577728,
+        "total_bytes": 85093777408
+      },
+      "memory_phases": {
+        "prefill": {
+          "peak_allocated_bytes": 35339585536,
+          "peak_reserved_bytes": 35817259008,
+          "allocated_bytes_at_end": 35083338240,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 35628860416,
+          "peak_reserved_bytes": 36656119808,
+          "allocated_bytes_at_end": 35485983744,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 35632096256,
+          "peak_reserved_bytes": 36656119808,
+          "allocated_bytes_at_end": 35489154048,
+          "inactive_split_bytes": 0
+        }
+      },
+      "timings_ns": {
+        "prefill_and_first_sample_wall_ns": 3565909448,
+        "decode_and_sampling_wall_ns": 38266539739,
+        "normal_decode_and_sampling_wall_ns": 37971282776,
+        "terminal_probe_wall_ns": 294868370,
+        "trace_materialize_wall_ns": 277531113,
+        "bulk_transfer_and_list_wall_ns": 42648068,
+        "row_construction_wall_ns": 234114538,
+        "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+      },
+      "model_parameter_bytes": 28631568384,
+      "kv_bytes": 6845104128,
+      "artifact_write_ns": 1132123648,
+      "aggregation_validation_ns": 1754110755,
+      "artifact_verify_ns": 5730981931,
+      "artifact_hash_ns": 2148272,
+      "final_matrix_validation_ns": 5525922829,
+      "parquet_bytes": 513514,
+      "npz_bytes": 59067,
+      "all_batch_files_bytes": 960447,
+      "pipeline_wall_ns": 56303587986,
+      "timing_sample_count": 1,
+      "oom": false,
+      "router_statistics_passed": true
+    },
+    {
+      "batch_size": 32,
+      "status": "validated",
+      "attempt": "/data/router-task04/results/allocator-expandable-v1/capacity-bs-032/repeat-000/fixed_active/bs-032/b032-c000-g000/attempt-000",
+      "memory": {
+        "peak_allocated_bytes": 42622517760,
+        "peak_reserved_bytes": 45189431296,
+        "driver_free_bytes_at_batch_end": 39360266240,
+        "total_bytes": 85093777408
+      },
+      "memory_phases": {
+        "prefill": {
+          "peak_allocated_bytes": 42039667200,
+          "peak_reserved_bytes": 43404754944,
+          "allocated_bytes_at_end": 41526575616,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 42616058368,
+          "peak_reserved_bytes": 45189431296,
+          "allocated_bytes_at_end": 42330305536,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 42622517760,
+          "peak_reserved_bytes": 45189431296,
+          "allocated_bytes_at_end": 42336633856,
+          "inactive_split_bytes": 0
+        }
+      },
+      "timings_ns": {
+        "prefill_and_first_sample_wall_ns": 4495558033,
+        "decode_and_sampling_wall_ns": 45398672611,
+        "normal_decode_and_sampling_wall_ns": 45051046373,
+        "terminal_probe_wall_ns": 347148748,
+        "trace_materialize_wall_ns": 529394858,
+        "bulk_transfer_and_list_wall_ns": 51124096,
+        "row_construction_wall_ns": 476701291,
+        "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+      },
+      "model_parameter_bytes": 28631568384,
+      "kv_bytes": 13690208256,
+      "artifact_write_ns": 1845834049,
+      "aggregation_validation_ns": 3011915147,
+      "artifact_verify_ns": 8877147434,
+      "artifact_hash_ns": 2856038,
+      "final_matrix_validation_ns": 8775698385,
+      "parquet_bytes": 957674,
+      "npz_bytes": 73085,
+      "all_batch_files_bytes": 1637763,
+      "pipeline_wall_ns": 73017450449,
+      "timing_sample_count": 1,
+      "oom": false,
+      "router_statistics_passed": true
+    },
+    {
+      "batch_size": 64,
+      "status": "validated",
+      "attempt": "/data/router-task04/results/allocator-expandable-v1/capacity-bs-064/repeat-000/fixed_active/bs-064/b064-c000-g000/attempt-000",
+      "memory": {
+        "peak_allocated_bytes": 56603360768,
+        "peak_reserved_bytes": 60628664320,
+        "driver_free_bytes_at_batch_end": 23921033216,
+        "total_bytes": 85093777408
+      },
+      "memory_phases": {
+        "prefill": {
+          "peak_allocated_bytes": 55439411200,
+          "peak_reserved_bytes": 58019807232,
+          "allocated_bytes_at_end": 54413050368,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 56590453760,
+          "peak_reserved_bytes": 60607692800,
+          "allocated_bytes_at_end": 56018948608,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 56603360768,
+          "peak_reserved_bytes": 60628664320,
+          "allocated_bytes_at_end": 56031593472,
+          "inactive_split_bytes": 0
+        }
+      },
+      "timings_ns": {
+        "prefill_and_first_sample_wall_ns": 6791782411,
+        "decode_and_sampling_wall_ns": 53289703432,
+        "normal_decode_and_sampling_wall_ns": 52874173619,
+        "terminal_probe_wall_ns": 415035490,
+        "trace_materialize_wall_ns": 1062899085,
+        "bulk_transfer_and_list_wall_ns": 67382679,
+        "row_construction_wall_ns": 992140852,
+        "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+      },
+      "model_parameter_bytes": 28631568384,
+      "kv_bytes": 27380416512,
+      "artifact_write_ns": 3230989162,
+      "aggregation_validation_ns": 5350012288,
+      "artifact_verify_ns": 15789993792,
+      "artifact_hash_ns": 4505985,
+      "final_matrix_validation_ns": 15264739461,
+      "parquet_bytes": 1856811,
+      "npz_bytes": 87772,
+      "all_batch_files_bytes": 2989920,
+      "pipeline_wall_ns": 100949481012,
+      "timing_sample_count": 1,
+      "oom": false,
+      "router_statistics_passed": true,
+      "overhead": {
+        "passed": true,
+        "measured_pairs": 3,
+        "discarded_warmup_pairs": 1,
+        "records": [
+          {
+            "pair": 1,
+            "off": {
+              "wall_ns": 59678510742,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 6470355284,
+                "decode_and_sampling_wall_ns": 53059386336,
+                "normal_decode_and_sampling_wall_ns": 52639615630,
+                "terminal_probe_wall_ns": 419123123,
+                "trace_materialize_wall_ns": 2944,
+                "bulk_transfer_and_list_wall_ns": 0,
+                "row_construction_wall_ns": 0,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 56595499008,
+              "peak_reserved_bytes": 60628664320,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 55439411200,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 54413050368,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 56582653440,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56011145728,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 56595499008,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56023729152,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "on": {
+              "wall_ns": 61077220574,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 6520557576,
+                "decode_and_sampling_wall_ns": 53542653247,
+                "normal_decode_and_sampling_wall_ns": 53119655140,
+                "terminal_probe_wall_ns": 422592002,
+                "trace_materialize_wall_ns": 862016563,
+                "bulk_transfer_and_list_wall_ns": 59995231,
+                "row_construction_wall_ns": 798637966,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 56603360768,
+              "peak_reserved_bytes": 60628664320,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 55439411200,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 54413050368,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 56590453760,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56018948608,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 56603360768,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56031593472,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "relative_wall_overhead": 0.023437411802161856
+          },
+          {
+            "pair": 2,
+            "off": {
+              "wall_ns": 60144835809,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 6465660213,
+                "decode_and_sampling_wall_ns": 53531169312,
+                "normal_decode_and_sampling_wall_ns": 53106366935,
+                "terminal_probe_wall_ns": 424239743,
+                "trace_materialize_wall_ns": 2537,
+                "bulk_transfer_and_list_wall_ns": 0,
+                "row_construction_wall_ns": 0,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 56595499008,
+              "peak_reserved_bytes": 60628664320,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 55439411200,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 54413050368,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 56582653440,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56011145728,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 56595499008,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56023729152,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "on": {
+              "wall_ns": 61668100096,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 6497672318,
+                "decode_and_sampling_wall_ns": 53977641924,
+                "normal_decode_and_sampling_wall_ns": 53560500339,
+                "terminal_probe_wall_ns": 416667348,
+                "trace_materialize_wall_ns": 1039622361,
+                "bulk_transfer_and_list_wall_ns": 66592448,
+                "row_construction_wall_ns": 969612854,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 56603360768,
+              "peak_reserved_bytes": 60628664320,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 55439411200,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 54413050368,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 56590453760,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56018948608,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 56603360768,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56031593472,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "relative_wall_overhead": 0.025326601469781718
+          },
+          {
+            "pair": 3,
+            "off": {
+              "wall_ns": 59935065088,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 6493589850,
+                "decode_and_sampling_wall_ns": 53290800249,
+                "normal_decode_and_sampling_wall_ns": 52869449243,
+                "terminal_probe_wall_ns": 420704518,
+                "trace_materialize_wall_ns": 3383,
+                "bulk_transfer_and_list_wall_ns": 0,
+                "row_construction_wall_ns": 0,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 56595499008,
+              "peak_reserved_bytes": 60628664320,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 55439411200,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 54413050368,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 56582653440,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56011145728,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 56595499008,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56023729152,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "on": {
+              "wall_ns": 61053576959,
+              "timings": {
+                "prefill_and_first_sample_wall_ns": 6519923839,
+                "decode_and_sampling_wall_ns": 53324040059,
+                "normal_decode_and_sampling_wall_ns": 52907308862,
+                "terminal_probe_wall_ns": 416292194,
+                "trace_materialize_wall_ns": 1057405528,
+                "bulk_transfer_and_list_wall_ns": 65631408,
+                "row_construction_wall_ns": 988410356,
+                "clock": "perf_counter_ns; CUDA synchronized at phase boundaries; includes Python and sampling"
+              },
+              "peak_allocated_bytes": 56603360768,
+              "peak_reserved_bytes": 60628664320,
+              "memory_phases": {
+                "prefill": {
+                  "peak_allocated_bytes": 55439411200,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 54413050368,
+                  "inactive_split_bytes": 0
+                },
+                "normal_decode": {
+                  "peak_allocated_bytes": 56590453760,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56018948608,
+                  "inactive_split_bytes": 0
+                },
+                "terminal_probe": {
+                  "peak_allocated_bytes": 56603360768,
+                  "peak_reserved_bytes": 60628664320,
+                  "allocated_bytes_at_end": 56031593472,
+                  "inactive_split_bytes": 0
+                }
+              }
+            },
+            "relative_wall_overhead": 0.018662061505359873
+          }
+        ],
+        "median_relative_wall_overhead": 0.023437411802161856,
+        "scope": "includes adapter setup, forward, sampling and trace materialization; excludes artifact writer; no GPU throughput claim"
+      },
+      "median_normal_decode_overhead": 0.008551392802973012
+    }
+  ],
+  "all_capacity_groups_complete": true,
+  "timing_scope": "synchronized phase wall time includes Python dispatch/sampling; NOT sum of pure CUDA kernel durations",
+  "three_repeat_estimate": {
+    "prefill_hours": 0.94950154263,
+    "normal_decode_hours": 8.785617367723333,
+    "terminal_probe_hours": 0.06868089198000002,
+    "trace_materialization_hours": 0.03127681535,
+    "artifact_write_hours": 0.24997333204,
+    "aggregation_and_validation_hours": 2.3203729699799998,
+    "pipeline_hours": 12.414038122873333,
+    "parquet_bytes": 196842612,
+    "npz_bytes": 28832760,
+    "batch_artifact_bytes": 478681464,
+    "batch_count": 1140,
+    "normal_forwards": 144780,
+    "terminal_probes": 1140,
+    "routed_raw_rows": 56623104,
+    "routed_aggregate_rows": 210124800,
+    "scope": "one capacity timing sample per BS; add 3 loads/inspection, final validation, transfer and 20-30% contingency; not guaranteed rental hours"
+  }
+}

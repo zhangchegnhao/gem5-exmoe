@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-11-30T13:26:44+00:00",
+  "filesystem_total_bytes": 137256165376,
+  "available_bytes": 75389714432,
+  "available_gib": 70.21214294433594,
+  "disk_30_gib_passed": true,
+  "gpu_free_mib": 81152,
+  "gpu_compute_processes": [],
+  "budget_user_confirmation": "预算足够",
+  "budget_amount_not_disclosed": true,
+  "formal_start_authorized": false,
+  "estimated_collection_hours": 4.138012707624445,
+  "estimated_complete_window_hours": [
+    5,
+    6
+  ],
+  "recommended_shutdown_hours_after_actual_start": 7
+}

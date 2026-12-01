@@ -1,0 +1,111 @@
+{
+  "config": {
+    "schema_version": 1,
+    "experiment_id": "mock-router-local-v1",
+    "dataset_id": "mock-v1",
+    "backend": "mock",
+    "purpose": "local",
+    "seed": 20261130,
+    "prompt_length": 8,
+    "decode": {
+      "output_tokens": 6,
+      "terminal_probe": true,
+      "mode": "fixed_active",
+      "prefill_chunk": 3,
+      "eos_ids": [
+        0
+      ]
+    },
+    "batch_sizes": [
+      1,
+      4
+    ],
+    "repeats": 1,
+    "audit": true,
+    "trace_enabled": true,
+    "max_buffer_bytes": 67108864,
+    "mock_layers": 3,
+    "mock_experts": 8,
+    "mock_top_k": 4,
+    "max_batches_per_size": null
+  },
+  "prompt_manifest_sha256": "398b68ea7982181dd1585b54938f849d3bf42ef3b1f34298d2a15828f8f88aef",
+  "batches": [
+    {
+      "repeat_id": 0,
+      "batch_size": 1,
+      "batch_id": "b001-c000-g000",
+      "prompt_indices": [
+        0
+      ]
+    },
+    {
+      "repeat_id": 0,
+      "batch_size": 1,
+      "batch_id": "b001-c000-g001",
+      "prompt_indices": [
+        1
+      ]
+    },
+    {
+      "repeat_id": 0,
+      "batch_size": 1,
+      "batch_id": "b001-c000-g002",
+      "prompt_indices": [
+        2
+      ]
+    },
+    {
+      "repeat_id": 0,
+      "batch_size": 1,
+      "batch_id": "b001-c000-g003",
+      "prompt_indices": [
+        3
+      ]
+    },
+    {
+      "repeat_id": 0,
+      "batch_size": 4,
+      "batch_id": "b004-c000-g000",
+      "prompt_indices": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "source_sha256": {
+    "a100/collect_env.py": "0cd5a14ba8123b2545b25cb08c47ff1f1ed87d7edc68e3314a79752f52e0703b",
+    "a100/common.py": "cc2cb405f2605170235e3297d8719cb16802576243e0ec3e302f4040a4c5a6f8",
+    "router_trace/README.md": "7d599af5fba39bff55c6ab04970accccf36341c7052276427edafad881c566ba",
+    "router_trace/VALIDATION.md": "afbc372bdc02726e5d44d7cb74c0c85cb5d0f7d780e66625be8b2e4122763b8e",
+    "router_trace/__init__.py": "b517287279aec0cdedb02af319ce4d19511d9993ec2ba843797129bfa651a200",
+    "router_trace/adapter.py": "18041f062a84aae3b0e5c41818cb3aab4ca59304b0e4bfde8408bc8d35396d5c",
+    "router_trace/artifacts.py": "c1e6e9c70c8c4ae63b6bbfee643d4b98ae6cfd90b07bef5c959636341f5c6eb4",
+    "router_trace/bootstrap.sh": "d6dce31f715fe3502ae030d623cb6b359070be3ccb233ca07322ca8ba1e85ea4",
+    "router_trace/cli.py": "3a3a9ee89702bbed99929ef3512919704ad441d83df2e7c68b99f0962615bc61",
+    "router_trace/collector.py": "f2a4787ab91789f765494be0c6dabeab1ba80a6d188af6c756e021a2d2e9f1d7",
+    "router_trace/common.py": "ac831b22b632d0a0d856fd491553c5e271f8d591ed250ff2b367607429bc7ad2",
+    "router_trace/configs/mock.json": "718c344db90f89983f3c3cdf539e3d9c682af0405f506c01be1ac02d23853299",
+    "router_trace/configs/mock_prompts.json": "398b68ea7982181dd1585b54938f849d3bf42ef3b1f34298d2a15828f8f88aef",
+    "router_trace/configs/qwen_bs64_stress.json": "738783a755f8eb4872e83de4e59001c2e58186f47e624e69c639bdd935c84f11",
+    "router_trace/configs/qwen_capacity_pilot.json": "4eac3d1062eab0c856bec66c113d081345273f8590d86f732d2c3a76147b95e7",
+    "router_trace/configs/qwen_full.json": "f250ee112d690dff30b3a456d28ab038ba0790b360f5f59e8339f2fb40331af7",
+    "router_trace/configs/qwen_smoke.json": "50f98843082d7861b51bc6e4581fbf25736503f6da6a302147288cb1f28e9293",
+    "router_trace/decode.py": "f90f957b960c1e37aa5274aec575562b195ce6df76b42e4c45b59e367aacb703",
+    "router_trace/inputs.py": "63b58740c3a88980eaf4bb79e09540b57e6e8cee5461c39026fac11e6b9f0d65",
+    "router_trace/models.py": "d95d6fef599dcbb2f3ecf966e996ae81fc31238e3783d85774c131112a97b283",
+    "router_trace/package.py": "44c279bffcff32c66a36ec01b3d0ae6eaa50175b46e2fb5ed35efecca0095ba1",
+    "router_trace/pilot.py": "18ab7462e110122de99cebc7370b4c41860dbf119fef102b78ba3afdb93b9778",
+    "router_trace/prepare_prompts.py": "824a0a14b095b13dee4a088f9eced1f5eb3496da903514fcb751e61efc91e27e",
+    "router_trace/provenance/generation_config.json": "c5b514da80320749cd57c739c26ddfe44834976109739779a477b60ccde29fb2",
+    "router_trace/provenance/qwen_config.json": "d0b1cd8f35beccb75211c06940da3274ea986363792ab0ececb60d4ec03dd8c6",
+    "router_trace/requirements-cpu.lock": "ba8f7a65d9f45e67adf4305079e5801eef7602b65a4dffdf504444139437a37b",
+    "router_trace/requirements-cuda.lock": "04ae36ff4bc5077d59888724f1909d34dcdb879f90293458be2f972dfa33f5e5",
+    "router_trace/requirements.lock": "468cdd7bfe79195a6d007290255a1e8af076ef07ab6e87e7bc854f14cf1f30be",
+    "router_trace/server.py": "0e46a53acb4c9244042aa644c072ba2c3355606b06ce293d1c7b9829ad47a447",
+    "router_trace/tests/test_pipeline.py": "673b1c22733bbd6146de4bc0aa69bb6f7f9837a840dbc7d7e9633d6e07b173ed"
+  },
+  "run_hash": "04c23b555874f0525d5ded6be44fa97cb686fa9ed657e208cd03187452ea0dce"
+}

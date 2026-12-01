@@ -1,0 +1,12 @@
+{
+  "run_hash": "04c23b555874f0525d5ded6be44fa97cb686fa9ed657e208cd03187452ea0dce",
+  "batch_count": 5,
+  "batches": [
+    "repeat-000/fixed_active/bs-001/b001-c000-g000/attempt-000",
+    "repeat-000/fixed_active/bs-001/b001-c000-g001/attempt-000",
+    "repeat-000/fixed_active/bs-001/b001-c000-g002/attempt-000",
+    "repeat-000/fixed_active/bs-001/b001-c000-g003/attempt-000",
+    "repeat-000/fixed_active/bs-004/b004-c000-g000/attempt-000"
+  ],
+  "status": "validated"
+}

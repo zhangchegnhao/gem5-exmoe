@@ -1,0 +1,14 @@
+['/model/HuggingFace/Qwen', '/model/ModelScope/Qwen']
+/usr/bin/python3: No module named pip
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0   284    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0 HTTP/2 307 
+access-control-allow-origin: https://huggingface.co
+access-control-expose-headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy
+access-control-max-age: 86400
+alt-svc: clear
+cache-control: no-store
+content-disposition: inline; filename*=UTF-8''config.json; filename="config.json";
+content-security-policy: default-src 'none'; sandbox
+ 0   919    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0

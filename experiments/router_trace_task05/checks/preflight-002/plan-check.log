@@ -1,0 +1,1 @@
+{"passed": true, "batches": 380, "counts": {"1": 256, "4": 64, "8": 32, "16": 16, "32": 8, "64": 4}, "output": "/data/router-task05/checks/preflight-002/frozen-batch-plan.json"}

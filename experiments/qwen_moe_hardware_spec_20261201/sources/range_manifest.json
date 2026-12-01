@@ -1,0 +1,490 @@
+{
+  "model_revision": "1a758c50ecb6350748b9ce0a99d2352fd9fc11c9",
+  "full_shard_sha256_verified": false,
+  "headers": [
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        8,
+        71367
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model-00001-of-00008.safetensors.header",
+      "sha256": "e50d8a1a5e1aa8f9bafe637659dc7ec31d07e58b720205ba002547f12773ba2f",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00001-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 3999614664,
+        "local_file": "model-00001-of-00008.safetensors.prefix",
+        "sha256": "4e6f3aaa845cdaba69c1f3e3700da2d9bf9cc0b2ac4bde4fc0b1436019150ada",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "44f12f5b3d4e8eebeb55fa733e9dbbd7e119c9bf1502251638223e0dc2a926f0"
+    },
+    {
+      "shard": "model-00002-of-00008.safetensors",
+      "range": [
+        8,
+        83791
+      ],
+      "remote_file_bytes": 3999385424,
+      "local_file": "model-00002-of-00008.safetensors.header",
+      "sha256": "61c3fd719c7434355ba7cd40700f247f9d2226fe53d6bf7e912e4db5229104fe",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00002-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00002-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 3999385424,
+        "local_file": "model-00002-of-00008.safetensors.prefix",
+        "sha256": "72cf80f26f65e5e3120fbf83b8e11e5b369a46b71315fcbb3cf189924950f48e",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00002-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "20a99873170c32cd91b489a10ab9408ca73d3f20cf5f57370cf31699aaf2d266"
+    },
+    {
+      "shard": "model-00003-of-00008.safetensors",
+      "range": [
+        8,
+        83431
+      ],
+      "remote_file_bytes": 3988628968,
+      "local_file": "model-00003-of-00008.safetensors.header",
+      "sha256": "b8301be7894c7d9b3a8e12e2e28f0b57cd1030c0bfe71a746032575451d44820",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00003-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00003-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 3988628968,
+        "local_file": "model-00003-of-00008.safetensors.prefix",
+        "sha256": "cb5ab23dfbfc8ecddcfa4fd8b1c95c3d95947c3606186bec03b8347412fce007",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00003-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "e0b7cd920fc98f99e1d83ea856e73f451029ed16dba7ff83b4b839e77ba2d229"
+    },
+    {
+      "shard": "model-00004-of-00008.safetensors",
+      "range": [
+        8,
+        84455
+      ],
+      "remote_file_bytes": 3999386088,
+      "local_file": "model-00004-of-00008.safetensors.header",
+      "sha256": "20f629770693bfdac68f75cd855b3a298775eb3d262f709ad71072cde2360af1",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00004-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00004-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 3999386088,
+        "local_file": "model-00004-of-00008.safetensors.prefix",
+        "sha256": "d87565bec500521dc3aa4a64b36d265815fc2d461126ff69a9ff2b45b8f4937f",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00004-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "e2be2af186e5c042e2246947d13640df5bd4ed59512932573996aca155b8e9a9"
+    },
+    {
+      "shard": "model-00005-of-00008.safetensors",
+      "range": [
+        8,
+        84111
+      ],
+      "remote_file_bytes": 3988629648,
+      "local_file": "model-00005-of-00008.safetensors.header",
+      "sha256": "247ad1fd8519ffa89ee9c68c86cb8f4455258a3edc823779123e4656b12aa2a4",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00005-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00005-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 3988629648,
+        "local_file": "model-00005-of-00008.safetensors.prefix",
+        "sha256": "1ca7ba02cef1be2b38e88647c465f6377953bf54f92d76e19a808275a86a6797",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00005-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "3b75e01d4df9de74823e146a2c1e8826c80f838dcc7d1bd3bf376b68b8a527da"
+    },
+    {
+      "shard": "model-00006-of-00008.safetensors",
+      "range": [
+        8,
+        84471
+      ],
+      "remote_file_bytes": 3999386104,
+      "local_file": "model-00006-of-00008.safetensors.header",
+      "sha256": "39b91691395941e553fb1d0b57716b17cf38c6a720bf5288570ca3ed3c98c170",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00006-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00006-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 3999386104,
+        "local_file": "model-00006-of-00008.safetensors.prefix",
+        "sha256": "ddd1d302f05e341c2510cd891e3f76381d22ccfa9fd9aa4b5e987a3fca74f3d5",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00006-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "c2fc223a88189b3950a4b737fe4c75ae40f792f2e7b30df159afe3cf392589d3"
+    },
+    {
+      "shard": "model-00007-of-00008.safetensors",
+      "range": [
+        8,
+        84111
+      ],
+      "remote_file_bytes": 3988629648,
+      "local_file": "model-00007-of-00008.safetensors.header",
+      "sha256": "f0d83c34f65aeebb7075926b9d58179fb7f1008e4d5c188ef9fa80a4cedf9fa8",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00007-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00007-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 3988629648,
+        "local_file": "model-00007-of-00008.safetensors.prefix",
+        "sha256": "1ca7ba02cef1be2b38e88647c465f6377953bf54f92d76e19a808275a86a6797",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00007-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "88b206c85ee08b9704d2ddb5dcf15b91e5d750884c767c29a93fc91781cb7267"
+    },
+    {
+      "shard": "model-00008-of-00008.safetensors",
+      "range": [
+        8,
+        815
+      ],
+      "remote_file_bytes": 668484400,
+      "local_file": "model-00008-of-00008.safetensors.header",
+      "sha256": "46bac60b9f592c76ac17d7b7b81247ec3470acb6a3ff6e78dff1da1f667a838f",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00008-of-00008.safetensors",
+      "content_range_verified": true,
+      "prefix": {
+        "shard": "model-00008-of-00008.safetensors",
+        "range": [
+          0,
+          7
+        ],
+        "remote_file_bytes": 668484400,
+        "local_file": "model-00008-of-00008.safetensors.prefix",
+        "sha256": "7f062c37f83b339d828edb6f12463856bf8de3f86a77e8ec888ccb60f626a9b8",
+        "http_status": 206,
+        "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00008-of-00008.safetensors",
+        "content_range_verified": true
+      },
+      "official_full_file_sha256_unverified": "996c5057f123db509d3c40c97d6e65dac35eb9ffc71f3ac324a0a531da43e112"
+    }
+  ],
+  "payloads": [
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        628172488,
+        633939655
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.experts.0.gate_proj.weight.bin",
+      "sha256": "a2b46a9d5d2d7123dea80c0dcb32d1931360239807dfb1666fda14f6fcb70bd1",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.experts.0.gate_proj.weight",
+      "shape": [
+        1408,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        633939656,
+        639706823
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.experts.0.up_proj.weight.bin",
+      "sha256": "66ea8bc6639db153d08ad241a1759d6bfe694d03e285928da37b96fa507aa570",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.experts.0.up_proj.weight",
+      "shape": [
+        1408,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        622405320,
+        628172487
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.experts.0.down_proj.weight.bin",
+      "sha256": "45297e79576d3833d3770a90f8817b2b6495398c7210cb183608d5b28175bf58",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.experts.0.down_proj.weight",
+      "shape": [
+        2048,
+        1408
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00004-of-00008.safetensors",
+      "range": [
+        2443811304,
+        2449578471
+      ],
+      "remote_file_bytes": 3999386088,
+      "local_file": "model.layers.12.mlp.experts.17.gate_proj.weight.bin",
+      "sha256": "976c9929354d234049f16a59165522b827aad0bc4576ad6b32def99b7c4951d2",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00004-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.12.mlp.experts.17.gate_proj.weight",
+      "shape": [
+        1408,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00004-of-00008.safetensors",
+      "range": [
+        2449578472,
+        2455345639
+      ],
+      "remote_file_bytes": 3999386088,
+      "local_file": "model.layers.12.mlp.experts.17.up_proj.weight.bin",
+      "sha256": "32bf1af0c52939371861ffca9c07c93c7f86789b8a5b12a2fea1758d50fec503",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00004-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.12.mlp.experts.17.up_proj.weight",
+      "shape": [
+        1408,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00004-of-00008.safetensors",
+      "range": [
+        2438044136,
+        2443811303
+      ],
+      "remote_file_bytes": 3999386088,
+      "local_file": "model.layers.12.mlp.experts.17.down_proj.weight.bin",
+      "sha256": "c86e636c89a8634c7e6beb086837d94600cf28f74fe4dc41c50404a053d4de12",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00004-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.12.mlp.experts.17.down_proj.weight",
+      "shape": [
+        2048,
+        1408
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00007-of-00008.safetensors",
+      "range": [
+        3851008144,
+        3856775311
+      ],
+      "remote_file_bytes": 3988629648,
+      "local_file": "model.layers.23.mlp.experts.59.gate_proj.weight.bin",
+      "sha256": "766dc45b08a4f7c838478bcce642d4e71b9c9c7e5d7364ed551e8e1096dea814",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00007-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.23.mlp.experts.59.gate_proj.weight",
+      "shape": [
+        1408,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00007-of-00008.safetensors",
+      "range": [
+        3856775312,
+        3862542479
+      ],
+      "remote_file_bytes": 3988629648,
+      "local_file": "model.layers.23.mlp.experts.59.up_proj.weight.bin",
+      "sha256": "29fc924d1a186ee03540db7970537984d49434e36b141572936119a86187c966",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00007-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.23.mlp.experts.59.up_proj.weight",
+      "shape": [
+        1408,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00007-of-00008.safetensors",
+      "range": [
+        3845240976,
+        3851008143
+      ],
+      "remote_file_bytes": 3988629648,
+      "local_file": "model.layers.23.mlp.experts.59.down_proj.weight.bin",
+      "sha256": "910d6b165fdc1bdc239121543a7b84ab8bc6ca3d58ae83b5888f895aa205303f",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00007-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.23.mlp.experts.59.down_proj.weight",
+      "shape": [
+        2048,
+        1408
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        1683809992,
+        1706878663
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.shared_expert.gate_proj.weight.bin",
+      "sha256": "e031f87ea43cab617a518ef35bc62566fb544243b9c9e6ce3fe00cb76fffbae8",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.shared_expert.gate_proj.weight",
+      "shape": [
+        5632,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        1706878664,
+        1729947335
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.shared_expert.up_proj.weight.bin",
+      "sha256": "999e14b1cb41b0b71e11cc9a13303a546e43e2fe1e74c7b6a00ce8f8169833b0",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.shared_expert.up_proj.weight",
+      "shape": [
+        5632,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        1660741320,
+        1683809991
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.shared_expert.down_proj.weight.bin",
+      "sha256": "67e4a8ef715057602903b122a15a806445f011aa13f20ae0bec37935beaf0fe5",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.shared_expert.down_proj.weight",
+      "shape": [
+        2048,
+        5632
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        1660495560,
+        1660741319
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.gate.weight.bin",
+      "sha256": "6427fef7c2ce3f37dd35f18143c8aad04aa9c3b2e460bccacfffaf32e0796a3f",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.gate.weight",
+      "shape": [
+        60,
+        2048
+      ],
+      "dtype": "BF16"
+    },
+    {
+      "shard": "model-00001-of-00008.safetensors",
+      "range": [
+        1729947336,
+        1729951431
+      ],
+      "remote_file_bytes": 3999614664,
+      "local_file": "model.layers.0.mlp.shared_expert_gate.weight.bin",
+      "sha256": "4fb9b72d98117103e7dc07d5d8b1e65ada54dec17e100c62af2a03ded38745b9",
+      "http_status": 206,
+      "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/resolve/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/model-00001-of-00008.safetensors",
+      "content_range_verified": true,
+      "tensor": "model.layers.0.mlp.shared_expert_gate.weight",
+      "shape": [
+        1,
+        2048
+      ],
+      "dtype": "BF16"
+    }
+  ]
+}

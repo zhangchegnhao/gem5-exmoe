@@ -1,0 +1,35 @@
+test_pipeline (unittest.loader._FailedTest) ... ERROR
+test_readiness (unittest.loader._FailedTest) ... ERROR
+
+======================================================================
+ERROR: test_pipeline (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_pipeline
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.10/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/tmp/router-source-task03-check/benchmarks/router_trace/tests/test_pipeline.py", line 15, in <module>
+    from benchmarks.router_trace.adapter import Adapter, inventory, instrumented_forward
+ModuleNotFoundError: No module named 'benchmarks'
+
+
+======================================================================
+ERROR: test_readiness (unittest.loader._FailedTest)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_readiness
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/unittest/loader.py", line 436, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.10/unittest/loader.py", line 377, in _get_module_from_name
+    __import__(name)
+  File "/tmp/router-source-task03-check/benchmarks/router_trace/tests/test_readiness.py", line 9, in <module>
+    from benchmarks.router_trace.artifacts import tensor_from_aggregate, write_batch, validate_batch
+ModuleNotFoundError: No module named 'benchmarks'
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (errors=2)

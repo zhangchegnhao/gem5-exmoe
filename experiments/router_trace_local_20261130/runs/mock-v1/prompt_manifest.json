@@ -1,0 +1,126 @@
+{
+  "schema_version": "router-prompts/1.0",
+  "dataset_id": "mock-v1",
+  "synthetic": true,
+  "tokenizer_model": null,
+  "tokenizer_revision": null,
+  "tokenizer_files_sha256": {},
+  "prompts": [
+    {
+      "prompt_id": "mock-0",
+      "cohort_id": "c000",
+      "source": "synthetic-test-only",
+      "provenance": {
+        "generator": "deterministic integer fixture; no dataset/checkpoint"
+      },
+      "token_sha256": "828705f07d1b7c6bbbac997bf23be2c71c0fb4185024847df7cc61be94899a9f",
+      "input_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "prompt_id": "mock-1",
+      "cohort_id": "c000",
+      "source": "synthetic-test-only",
+      "provenance": {
+        "generator": "deterministic integer fixture; no dataset/checkpoint"
+      },
+      "token_sha256": "b42fc862916fdf0be218c77c9f63f96e5cbc563698e2ca9763e0b90c8902b070",
+      "input_ids": [
+        0,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "attention_mask": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "prompt_id": "mock-2",
+      "cohort_id": "c000",
+      "source": "synthetic-test-only",
+      "provenance": {
+        "generator": "deterministic integer fixture; no dataset/checkpoint"
+      },
+      "token_sha256": "849c936c61291e261262933bf1e61be80a55040f0b18f79950c8e4331fa2df12",
+      "input_ids": [
+        3,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "prompt_id": "mock-3",
+      "cohort_id": "c000",
+      "source": "synthetic-test-only",
+      "provenance": {
+        "generator": "deterministic integer fixture; no dataset/checkpoint"
+      },
+      "token_sha256": "3397c9565033aadc9ddc69f22ecf2f83084c70f54358a25761810c616912bc00",
+      "input_ids": [
+        4,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

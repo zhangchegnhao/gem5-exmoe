@@ -1,0 +1,203 @@
+{
+  "scope": "Exact fixed-active counts; codec sizes measured from synthetic fixtures, NOT bounds or real-model observations",
+  "groups": [
+    {
+      "batch_size": 1,
+      "batches_per_repeat": 256,
+      "normal_decode_forwards": 32512,
+      "terminal_probes": 256,
+      "total_decode_forwards": 32768,
+      "prefill_chunk_forwards": 2048,
+      "routed_raw_rows": 3145728,
+      "routed_aggregate_rows": 47185920,
+      "shared_raw_rows": 786432,
+      "shared_aggregate_rows": 786432,
+      "uint8_load_bytes_per_repeat": 47185920,
+      "uint32_load_bytes_per_repeat": 188743680,
+      "codec_scenarios": {
+        "skewed": {
+          "raw_parquet_bytes_per_batch": 24886,
+          "aggregate_parquet_bytes_per_batch": 9238,
+          "npz_bytes_per_batch": 3224
+        },
+        "dispersed": {
+          "raw_parquet_bytes_per_batch": 34114,
+          "aggregate_parquet_bytes_per_batch": 22868,
+          "npz_bytes_per_batch": 16293
+        }
+      }
+    },
+    {
+      "batch_size": 4,
+      "batches_per_repeat": 64,
+      "normal_decode_forwards": 8128,
+      "terminal_probes": 64,
+      "total_decode_forwards": 8192,
+      "prefill_chunk_forwards": 512,
+      "routed_raw_rows": 3145728,
+      "routed_aggregate_rows": 11796480,
+      "shared_raw_rows": 786432,
+      "shared_aggregate_rows": 196608,
+      "uint8_load_bytes_per_repeat": 11796480,
+      "uint32_load_bytes_per_repeat": 47185920,
+      "codec_scenarios": {
+        "skewed": {
+          "raw_parquet_bytes_per_batch": 74788,
+          "aggregate_parquet_bytes_per_batch": 9238,
+          "npz_bytes_per_batch": 3225
+        },
+        "dispersed": {
+          "raw_parquet_bytes_per_batch": 111717,
+          "aggregate_parquet_bytes_per_batch": 41153,
+          "npz_bytes_per_batch": 33568
+        }
+      }
+    },
+    {
+      "batch_size": 8,
+      "batches_per_repeat": 32,
+      "normal_decode_forwards": 4064,
+      "terminal_probes": 32,
+      "total_decode_forwards": 4096,
+      "prefill_chunk_forwards": 256,
+      "routed_raw_rows": 3145728,
+      "routed_aggregate_rows": 5898240,
+      "shared_raw_rows": 786432,
+      "shared_aggregate_rows": 98304,
+      "uint8_load_bytes_per_repeat": 5898240,
+      "uint32_load_bytes_per_repeat": 23592960,
+      "codec_scenarios": {
+        "skewed": {
+          "raw_parquet_bytes_per_batch": 147010,
+          "aggregate_parquet_bytes_per_batch": 9238,
+          "npz_bytes_per_batch": 3225
+        },
+        "dispersed": {
+          "raw_parquet_bytes_per_batch": 220813,
+          "aggregate_parquet_bytes_per_batch": 53291,
+          "npz_bytes_per_batch": 45182
+        }
+      }
+    },
+    {
+      "batch_size": 16,
+      "batches_per_repeat": 16,
+      "normal_decode_forwards": 2032,
+      "terminal_probes": 16,
+      "total_decode_forwards": 2048,
+      "prefill_chunk_forwards": 128,
+      "routed_raw_rows": 3145728,
+      "routed_aggregate_rows": 2949120,
+      "shared_raw_rows": 786432,
+      "shared_aggregate_rows": 49152,
+      "uint8_load_bytes_per_repeat": 2949120,
+      "uint32_load_bytes_per_repeat": 11796480,
+      "codec_scenarios": {
+        "skewed": {
+          "raw_parquet_bytes_per_batch": 285733,
+          "aggregate_parquet_bytes_per_batch": 9238,
+          "npz_bytes_per_batch": 3227
+        },
+        "dispersed": {
+          "raw_parquet_bytes_per_batch": 433350,
+          "aggregate_parquet_bytes_per_batch": 60575,
+          "npz_bytes_per_batch": 58138
+        }
+      }
+    },
+    {
+      "batch_size": 32,
+      "batches_per_repeat": 8,
+      "normal_decode_forwards": 1016,
+      "terminal_probes": 8,
+      "total_decode_forwards": 1024,
+      "prefill_chunk_forwards": 64,
+      "routed_raw_rows": 3145728,
+      "routed_aggregate_rows": 1474560,
+      "shared_raw_rows": 786432,
+      "shared_aggregate_rows": 24576,
+      "uint8_load_bytes_per_repeat": 1474560,
+      "uint32_load_bytes_per_repeat": 5898240,
+      "codec_scenarios": {
+        "skewed": {
+          "raw_parquet_bytes_per_batch": 569465,
+          "aggregate_parquet_bytes_per_batch": 9238,
+          "npz_bytes_per_batch": 3228
+        },
+        "dispersed": {
+          "raw_parquet_bytes_per_batch": 864672,
+          "aggregate_parquet_bytes_per_batch": 67460,
+          "npz_bytes_per_batch": 71737
+        }
+      }
+    },
+    {
+      "batch_size": 64,
+      "batches_per_repeat": 4,
+      "normal_decode_forwards": 508,
+      "terminal_probes": 4,
+      "total_decode_forwards": 512,
+      "prefill_chunk_forwards": 32,
+      "routed_raw_rows": 3145728,
+      "routed_aggregate_rows": 737280,
+      "shared_raw_rows": 786432,
+      "shared_aggregate_rows": 12288,
+      "uint8_load_bytes_per_repeat": 737280,
+      "uint32_load_bytes_per_repeat": 2949120,
+      "codec_scenarios": {
+        "skewed": {
+          "raw_parquet_bytes_per_batch": 1140888,
+          "aggregate_parquet_bytes_per_batch": 9238,
+          "npz_bytes_per_batch": 3227
+        },
+        "dispersed": {
+          "raw_parquet_bytes_per_batch": 1731445,
+          "aggregate_parquet_bytes_per_batch": 86937,
+          "npz_bytes_per_batch": 84654
+        }
+      }
+    }
+  ],
+  "per_repeat": {
+    "batches_per_repeat": 380,
+    "normal_decode_forwards": 48260,
+    "terminal_probes": 380,
+    "total_decode_forwards": 48640,
+    "prefill_chunk_forwards": 3040,
+    "routed_raw_rows": 18874368,
+    "routed_aggregate_rows": 70041600,
+    "shared_raw_rows": 4718592,
+    "shared_aggregate_rows": 1167360,
+    "uint8_load_bytes_per_repeat": 70041600,
+    "uint32_load_bytes_per_repeat": 280166400
+  },
+  "three_repeats": {
+    "batches_per_repeat": 1140,
+    "normal_decode_forwards": 144780,
+    "terminal_probes": 1140,
+    "total_decode_forwards": 145920,
+    "prefill_chunk_forwards": 9120,
+    "routed_raw_rows": 56623104,
+    "routed_aggregate_rows": 210124800,
+    "shared_raw_rows": 14155776,
+    "shared_aggregate_rows": 3502080,
+    "uint8_load_bytes_per_repeat": 210124800,
+    "uint32_load_bytes_per_repeat": 840499200
+  },
+  "codec_bytes_per_repeat": {
+    "skewed": {
+      "raw_parquet_bytes_per_batch": 29552568,
+      "aggregate_parquet_bytes_per_batch": 3510440,
+      "npz_bytes_per_batch": 1225308
+    },
+    "dispersed": {
+      "raw_parquet_bytes_per_batch": 43725844,
+      "aggregate_parquet_bytes_per_batch": 12049940,
+      "npz_bytes_per_batch": 9607904
+    }
+  },
+  "parquet_inclusions": "routed raw and dense aggregate only; shared/auxiliary/audit/provenance/backup not included",
+  "operational_disk_budget_gib": 30,
+  "backup_additional_gib": 30,
+  "uint8_safe_reason": "unique experts per token => per-expert load <= active_B <=64; reduce with uint64 since B*K may be256"
+}

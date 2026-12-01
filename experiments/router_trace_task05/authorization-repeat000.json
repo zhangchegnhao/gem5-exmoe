@@ -1,0 +1,18 @@
+{
+  "approved": true,
+  "repeat_id": 0,
+  "run_hash": "7c1d3fd26f76d54214004fb4d7a457fb66db68be47fb4cd992459ac985ae6df0",
+  "human_authorization_reference": "User message in this conversation: 授权启动; limited to Task05 repeat-000 (380 batches) and subsequent acceptance/backup.",
+  "approved_at_utc": "2026-11-30T13:28:49.993292+00:00",
+  "valid_until_utc": "2026-11-30T14:28:49.993292+00:00",
+  "budget": {
+    "user_confirmed_sufficient": true,
+    "human_budget_reference": "User message: 预算足够，目前已经扩容至150GB; reviewed estimate 5–6h, shutdown suggestion 7h from actual start.",
+    "execution_cap_hours": 6,
+    "currency": null,
+    "hourly_rate": null,
+    "current_accrued_cost": null
+  },
+  "automatic_shutdown_authorized": false,
+  "repeat001_or_002_authorized": false
+}

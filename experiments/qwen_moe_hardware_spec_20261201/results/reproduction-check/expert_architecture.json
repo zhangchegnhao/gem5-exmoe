@@ -1,0 +1,268 @@
+{
+  "provenance": "provenance.json",
+  "transformer_layers": 24,
+  "moe_layers": 24,
+  "routed_experts_per_layer": 60,
+  "top_k": 4,
+  "shared_experts_per_layer": 1,
+  "routed_experts_total": 1440,
+  "shared_experts_total": 24,
+  "all_layers_consistent": true,
+  "norm_topk_prob": false,
+  "mlp_only_layers_effective": [],
+  "layer_weights_independent": {
+    "distinct_parameter_objects": true,
+    "nonoverlapping_checkpoint_storage": true,
+    "distinct_expert_matrix_contents": null,
+    "unique_matrix_hashes": 12,
+    "matrices": 4392,
+    "content_comparison_scope": "sampled payloads only",
+    "meaning": "No layer/expert weight tying; shared expert means shared across tokens within its layer."
+  },
+  "evidence_kinds": {
+    "layer_expert_counts": "actual weight inventory + instantiated source modules",
+    "top_k": "config + actual Python module attribute/forward (not encoded in weights)"
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.0.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.0.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 1,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.1.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.1.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 2,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.2.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.2.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 3,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.3.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.3.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 4,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.4.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.4.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 5,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.5.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.5.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 6,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.6.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.6.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 7,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.7.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.7.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 8,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.8.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.8.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 9,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.9.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.9.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 10,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.10.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.10.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 11,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.11.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.11.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 12,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.12.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.12.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 13,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.13.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.13.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 14,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.14.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.14.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 15,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.15.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.15.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 16,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.16.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.16.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 17,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.17.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.17.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 18,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.18.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.18.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 19,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.19.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.19.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 20,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.20.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.20.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 21,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.21.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.21.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 22,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.22.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.22.mlp.shared_expert_gate.weight"
+    },
+    {
+      "layer": 23,
+      "routed_experts": 60,
+      "top_k": 4,
+      "shared_experts": 1,
+      "shared_width": 5632,
+      "expert_weight_bytes": 1107296256,
+      "router_weight": "model.layers.23.mlp.gate.weight",
+      "shared_gate_weight": "model.layers.23.mlp.shared_expert_gate.weight"
+    }
+  ]
+}

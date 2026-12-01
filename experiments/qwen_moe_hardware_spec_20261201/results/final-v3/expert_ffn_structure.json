@@ -1,0 +1,55 @@
+{
+  "provenance": "provenance.json",
+  "evidence_kind": "audited source + all actual matrix keys/shapes",
+  "source": {
+    "file": "../../sources/modeling_qwen2_moe.py",
+    "relative_to": "this report directory",
+    "classes": {
+      "Qwen2MoeMLP": [
+        293,
+        305
+      ],
+      "Qwen2MoeSparseMoeBlock": [
+        656,
+        715
+      ],
+      "Qwen2MoeDecoderLayer": [
+        718,
+        813
+      ],
+      "Qwen2MoeRMSNorm": [
+        148,
+        165
+      ]
+    }
+  },
+  "ffn_type": "SwiGLU",
+  "activation": "SiLU",
+  "matrix_layout": "[out_features, in_features]",
+  "expert_formula_row_vectors": "F_e(X) = (SiLU(X @ W_gate_e.T) * (X @ W_up_e.T)) @ W_down_e.T",
+  "matches_requested_formula": true,
+  "elementwise_operation": "Hadamard multiply",
+  "bias": false,
+  "internal_normalization": null,
+  "internal_extra_scaling": null,
+  "internal_dropout": null,
+  "routing": {
+    "logits": "X @ W_router.T",
+    "softmax": "FP32 over all 60 experts",
+    "selection": "top-4",
+    "topk_renormalization": false,
+    "cast": "selected probabilities cast to hidden_states.dtype",
+    "combine": "sum_{e in top4} p_e * F_e(X), via index_add_"
+  },
+  "shared_expert": {
+    "formula": "sigmoid(X @ W_shared_gate.T) * F_shared(X)",
+    "always_active": true,
+    "shared_gate_shape": [
+      1,
+      2048
+    ]
+  },
+  "moe_formula": "M(X) = sum_{e in Top4(softmax(X W_router.T))} p_e F_e(X) + sigmoid(X W_shared_gate.T) F_shared(X)",
+  "layer_context": "X = post_attention_layernorm(H); H_out = H + M(X). RMSNorm and residual are outside the expert.",
+  "auxiliary_loss": "router_aux_loss_coef=0.001 affects optional training loss, not inference expert scaling"
+}

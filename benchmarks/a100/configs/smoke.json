@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "description": "Synthetic tiny correctness and installation smoke; not an LLM performance baseline.",
+  "seed": 20261125,
+  "dtype": "float16",
+  "attention_backend": "flash",
+  "measurement": {"warmup": 3, "samples": 5, "inner_iterations": 2, "max_memory_fraction": 0.7},
+  "suites": [
+    {"name": "qkv", "kind": "gemm", "m": [1, 4], "k": 64, "n": 192},
+    {"name": "decode_attention", "kind": "attention", "batch": [1, 2], "context": [32], "q_heads": 4, "kv_heads": 2, "head_dim": 32},
+    {"name": "router", "kind": "router", "tokens": [1, 4], "hidden": 64, "experts": 4, "top_k": 2},
+    {"name": "expert", "kind": "expert", "tokens": [1, 4], "hidden": 64, "intermediate": 128},
+    {"name": "dispatch", "kind": "dispatch", "tokens": [4], "hidden": 64, "experts": 4, "top_k": 2, "routing": ["balanced", "skewed"]},
+    {"name": "combine", "kind": "combine", "tokens": [4], "hidden": 64, "experts": 4, "top_k": 2, "routing": ["balanced", "skewed"]}
+  ]
+}

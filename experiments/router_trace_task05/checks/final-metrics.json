@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "repeat_id": 0,
+  "batches": 380,
+  "failed_attempts": 0,
+  "retries": 0,
+  "forward_counts": {
+    "prefill": 3040,
+    "normal_decode": 48260,
+    "terminal_probe": 380
+  },
+  "forward_metadata_exact": true,
+  "started_utc": "2026-11-30T13:30:27.416183+00:00",
+  "cli_finished_utc": "2026-11-30T17:36:32.592510+00:00",
+  "cloud_accepted_utc": "2026-11-30T17:55:48.355528+00:00",
+  "cli_wall_seconds": 14765.176160980998,
+  "cli_final_validation_seconds": 1123.882176814,
+  "launch_through_collection_before_final_validation_seconds": 13641.293984166998,
+  "extra_cli_acceptance_seconds": 1155.763018,
+  "cloud_start_to_accepted_seconds": 15920.939345,
+  "memory": [
+    {
+      "batch_size": 1,
+      "batches": 256,
+      "phases": {
+        "prefill": {
+          "peak_allocated_bytes": 29059027456,
+          "peak_reserved_bytes": 29219618816,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 29079825408,
+          "peak_reserved_bytes": 29219618816,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 29080050688,
+          "peak_reserved_bytes": 29219618816,
+          "inactive_split_bytes": 0
+        }
+      },
+      "minimum_driver_free_at_batch_end_bytes": 55330078720,
+      "final_kv_cache_bytes": [
+        427819008
+      ],
+      "model_parameter_bytes": [
+        28631568384
+      ]
+    },
+    {
+      "batch_size": 4,
+      "batches": 64,
+      "phases": {
+        "prefill": {
+          "peak_allocated_bytes": 30315363840,
+          "peak_reserved_bytes": 30771511296,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 30389632000,
+          "peak_reserved_bytes": 30771511296,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 30390459392,
+          "peak_reserved_bytes": 30771511296,
+          "inactive_split_bytes": 0
+        }
+      },
+      "minimum_driver_free_at_batch_end_bytes": 53778186240,
+      "final_kv_cache_bytes": [
+        1711276032
+      ],
+      "model_parameter_bytes": [
+        28631568384
+      ]
+    },
+    {
+      "batch_size": 8,
+      "batches": 32,
+      "phases": {
+        "prefill": {
+          "peak_allocated_bytes": 31990287360,
+          "peak_reserved_bytes": 32763805696,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 32136041472,
+          "peak_reserved_bytes": 32763805696,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 32137671680,
+          "peak_reserved_bytes": 32763805696,
+          "inactive_split_bytes": 0
+        }
+      },
+      "minimum_driver_free_at_batch_end_bytes": 51785891840,
+      "final_kv_cache_bytes": [
+        3422552064
+      ],
+      "model_parameter_bytes": [
+        28631568384
+      ]
+    },
+    {
+      "batch_size": 16,
+      "batches": 16,
+      "phases": {
+        "prefill": {
+          "peak_allocated_bytes": 35340398080,
+          "peak_reserved_bytes": 36958109696,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 35628860416,
+          "peak_reserved_bytes": 36958109696,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 35632096256,
+          "peak_reserved_bytes": 36958109696,
+          "inactive_split_bytes": 0
+        }
+      },
+      "minimum_driver_free_at_batch_end_bytes": 47591587840,
+      "final_kv_cache_bytes": [
+        6845104128
+      ],
+      "model_parameter_bytes": [
+        28631568384
+      ]
+    },
+    {
+      "batch_size": 32,
+      "batches": 8,
+      "phases": {
+        "prefill": {
+          "peak_allocated_bytes": 42040413696,
+          "peak_reserved_bytes": 44654657536,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 42616058368,
+          "peak_reserved_bytes": 44654657536,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 42622517760,
+          "peak_reserved_bytes": 44654657536,
+          "inactive_split_bytes": 0
+        }
+      },
+      "minimum_driver_free_at_batch_end_bytes": 39895040000,
+      "final_kv_cache_bytes": [
+        13690208256
+      ],
+      "model_parameter_bytes": [
+        28631568384
+      ]
+    },
+    {
+      "batch_size": 64,
+      "batches": 4,
+      "phases": {
+        "prefill": {
+          "peak_allocated_bytes": 55439961600,
+          "peak_reserved_bytes": 61159243776,
+          "inactive_split_bytes": 0
+        },
+        "normal_decode": {
+          "peak_allocated_bytes": 56590453760,
+          "peak_reserved_bytes": 61159243776,
+          "inactive_split_bytes": 0
+        },
+        "terminal_probe": {
+          "peak_allocated_bytes": 56603360768,
+          "peak_reserved_bytes": 61159243776,
+          "inactive_split_bytes": 0
+        }
+      },
+      "minimum_driver_free_at_batch_end_bytes": 23390453760,
+      "final_kv_cache_bytes": [
+        27380416512
+      ],
+      "model_parameter_bytes": [
+        28631568384
+      ]
+    }
+  ],
+  "driver_telemetry": {
+    "samples": 14757,
+    "interval_ms": 1000,
+    "peak_used_mib": 58845,
+    "minimum_free_mib": 22307,
+    "scope": "sampled driver peak; lower bound, separate from exact allocator peak"
+  },
+  "run_files": 6122,
+  "run_bytes": 172379081,
+  "parquet_files": 3040,
+  "npz_files": 380,
+  "next_repeats_started": false,
+  "timing_scope": "phase wall clocks include Python and sampling; no pure kernel or energy estimate"
+}

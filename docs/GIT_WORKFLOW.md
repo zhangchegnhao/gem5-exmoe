@@ -72,6 +72,20 @@ git push origin main
 
 首次快照的离线包是不可变历史证据，不代表以后源码自动更新了发布包。历史 `release_hardware.py` 依赖独立的 AttAcc/Ramulator Git 上游历史；在新 clone 中不应运行它来生成新包，须先适配为根仓库版本来源。现有离线 `reproduce_release.py` 不受此限制。当前硬件与 GPU 测试可在构建后运行，但未校准的 A100a 性能模型仍不能作为实机 LLM 结果。
 
+## 2026-12-01 阶段快照
+
+新增纳管 A100 算子采集工具、Router Trace 采集/回放工具、冻结 Mixed 输入和原始小数据源及其
+Tokenizer/许可、Task04 Pilot 配置与验收、Task05 repeat-000 的分析/图表/验收、Qwen MoE
+硬件规格提取脚本与报告，以及 Sieve 原文硬件核查。对应清单见
+`provenance/stage_snapshot_20261201.json`，纳管范围与校验结果见
+`docs/STAGE_SNAPSHOT_20261201.md`。
+
+本快照不是所有原始数据的完整远端备份。Task04/05 云端导出归档、重复 restored/rehearsal 树、
+Qwen 抽样矩阵 `.bin` 及未完成的完整权重下载留在原工作区，没有删除或移动。
+清单记录主要归档和抽样载荷的 SHA256；恢复原始路由数据仍需原归档，重跑抽样权重 probe
+需先按实验 README 的固定 revision 重新获取 Range 载荷。摘要引用的原始路径不保证存在于新 clone。
+冻结工作负载保留源码数据和许可，可以用 `verify_bundle.py` 独立核验。
+
 ## 许可证
 
 保留所有第三方原始许可证：AttAcc 的 `LICENSE`、Ramulator 的 `LICENSE`、离线依赖包内许可证，以及 gem5 子模块许可证。未擅自为项目原创部分新增开源许可；公开仓库本身不等同于对全部内容授予统一许可证。
